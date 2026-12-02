@@ -1,0 +1,5 @@
+﻿Stage,Operation,Purpose,Input and output
+Sensor matching,Joint discrete orientation search and linear assignment,Estimate sensor correspondence and initial orientation together,Block features to sensor matches
+Affected sensor localization,Positive-control score calibration,Put block scores on a common scale and select the affected sensor,Correctly worn reference and target recording to selected sensor
+Orientation correction,Discrete initialization and continuous refinement,Reduce quantization error from the finite rotation set,Discrete orientation to continuous rotation
+Evaluation,Classification metrics and residual orientation angle,Assess recognition recovery and coordinate correction,"F1, accuracy, and relative residual angle"

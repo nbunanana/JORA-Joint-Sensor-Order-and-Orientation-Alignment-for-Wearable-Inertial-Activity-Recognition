@@ -1,0 +1,24 @@
+﻿Dataset,Method,Condition,Accuracy (fraction),Macro-F1 (fraction)
+DSADS,TENT,"Synthetic sensor swap and rotation (45°, 60°, 90°, 180°)",0.8655970000000001,0.8388
+DSADS,SHOT-IM,"Synthetic sensor swap and rotation (45°, 60°, 90°, 180°)",0.9306610000000001,0.918438
+DSADS,Affine,"Synthetic sensor swap and rotation (45°, 60°, 90°, 180°)",0.9366450000000001,0.919801
+DSADS,JORA,"Synthetic sensor swap and rotation (45°, 60°, 90°, 180°)",0.920973,0.9031440000000001
+PAMAP2,TENT,"Synthetic sensor swap and rotation (45°, 60°, 90°, 180°)",0.597939,0.542851
+PAMAP2,SHOT-IM,"Synthetic sensor swap and rotation (45°, 60°, 90°, 180°)",0.7984610000000001,0.759461
+PAMAP2,Affine,"Synthetic sensor swap and rotation (45°, 60°, 90°, 180°)",0.70796,0.6651980000000001
+PAMAP2,JORA,"Synthetic sensor swap and rotation (45°, 60°, 90°, 180°)",0.861193,0.8282590000000001
+Opportunity,TENT,"Synthetic sensor swap and rotation (45°, 60°, 90°, 180°)",0.74973,0.724328
+Opportunity,SHOT-IM,"Synthetic sensor swap and rotation (45°, 60°, 90°, 180°)",0.723263,0.716117
+Opportunity,Affine,"Synthetic sensor swap and rotation (45°, 60°, 90°, 180°)",0.8503189999999999,0.817839
+Opportunity,JORA,"Synthetic sensor swap and rotation (45°, 60°, 90°, 180°)",0.7826569999999999,0.739819
+RealWorld,TENT,"Synthetic sensor swap and rotation (45°, 60°, 90°, 180°)",0.7864669999999999,0.7575799999999999
+RealWorld,SHOT-IM,"Synthetic sensor swap and rotation (45°, 60°, 90°, 180°)",0.7985939999999999,0.765697
+RealWorld,Affine,"Synthetic sensor swap and rotation (45°, 60°, 90°, 180°)",0.7459669999999999,0.7159650000000001
+RealWorld,JORA,"Synthetic sensor swap and rotation (45°, 60°, 90°, 180°)",0.8005140000000001,0.768562
+HARTH,TENT,"Synthetic sensor swap and rotation (45°, 60°, 90°, 180°)",0.663986,0.44589599999999996
+HARTH,SHOT-IM,"Synthetic sensor swap and rotation (45°, 60°, 90°, 180°)",0.288826,0.250018
+HARTH,Affine,"Synthetic sensor swap and rotation (45°, 60°, 90°, 180°)",0.723119,0.520702
+HARTH,JORA,"Synthetic sensor swap and rotation (45°, 60°, 90°, 180°)",0.963473,0.828907
+REALDISP,Uncorrected,Real self-placement; fixed sensor order,0.724623,0.714571
+REALDISP,Affine,Real self-placement; fixed sensor order,0.8668210000000001,0.84085
+REALDISP,JORA,Real self-placement; fixed sensor order,0.9539310000000001,0.9520069999999999

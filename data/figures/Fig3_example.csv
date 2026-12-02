@@ -1,0 +1,17 @@
+﻿Field,Value
+Dataset,PAMAP2
+Activity,Running
+Subject / recording,106
+Evaluation split (zero-based),4
+Window index (zero-based),3327
+Sample rate (Hz),20
+Samples in window,100
+Rotation applied about sensor y-axis (deg),60
+Rotated sensor,Chest
+Observed order,Ankle → Wrist → Chest
+Restored order,Wrist → Chest → Ankle
+Waveform source,Preprocessed PAMAP2 accelerometer record used by the main experiment.
+Before JORA,Recorded signals with the main experiment’s permutation and 60° chest-sensor rotation.
+After JORA,Same input after estimated reordering and the saved continuous orientation correction.
+Original,"The same samples before synthetic perturbation, shown for comparison."
+Window selection,Running window nearest the median after/before RMS error ratio of the 35 running windows in this evaluation split.

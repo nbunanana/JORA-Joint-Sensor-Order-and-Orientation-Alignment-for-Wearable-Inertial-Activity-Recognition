@@ -1,0 +1,66 @@
+{
+  "dataset": "HARTH",
+  "position": "multi",
+  "device": null,
+  "fs": 20.0,
+  "modality": "acc",
+  "channels": [
+    "harth_back_acc_x",
+    "harth_back_acc_y",
+    "harth_back_acc_z",
+    "harth_thigh_acc_x",
+    "harth_thigh_acc_y",
+    "harth_thigh_acc_z"
+  ],
+  "window": 100,
+  "stride": 50,
+  "harmonised": true,
+  "positions": [
+    "harth_back",
+    "harth_thigh"
+  ],
+  "raw_to_common": {
+    "0": 0,
+    "1": 1,
+    "3": 2,
+    "4": 3,
+    "6": 4,
+    "5": 5,
+    "7": 6
+  },
+  "classes": {
+    "0": "walking",
+    "1": "running",
+    "2": "stairs_up",
+    "3": "stairs_down",
+    "4": "sitting",
+    "5": "standing",
+    "6": "lying"
+  },
+  "n_positions": 2,
+  "channels_per_position": 3,
+  "store": "xd_HARTH_multi",
+  "n_windows": 40782,
+  "C": 6,
+  "T": 100,
+  "dtype": "float32",
+  "X_file": "X.f32",
+  "classes_present": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "class_hist": [
+    7776,
+    2220,
+    292,
+    150,
+    23043,
+    3928,
+    3373
+  ]
+}

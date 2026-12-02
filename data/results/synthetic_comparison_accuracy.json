@@ -1,0 +1,5186 @@
+[
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 0,
+    "setting": "S45",
+    "method": "Affine",
+    "correct": 326,
+    "total": 329,
+    "macro_f1": 0.9908721617116315
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 0,
+    "setting": "S45",
+    "method": "TENT",
+    "correct": 268,
+    "total": 329,
+    "macro_f1": 0.7759216589861752
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 0,
+    "setting": "S45",
+    "method": "SHOT-IM",
+    "correct": 280,
+    "total": 329,
+    "macro_f1": 0.8044579533941236
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 0,
+    "setting": "S45",
+    "method": "JORA",
+    "correct": 261,
+    "total": 329,
+    "macro_f1": 0.7423409625911115
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 0,
+    "setting": "S60",
+    "method": "Affine",
+    "correct": 328,
+    "total": 329,
+    "macro_f1": 0.9969601422912119
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 0,
+    "setting": "S60",
+    "method": "TENT",
+    "correct": 263,
+    "total": 329,
+    "macro_f1": 0.7615987400640114
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 0,
+    "setting": "S60",
+    "method": "SHOT-IM",
+    "correct": 278,
+    "total": 329,
+    "macro_f1": 0.8005473453749316
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 0,
+    "setting": "S60",
+    "method": "JORA",
+    "correct": 203,
+    "total": 329,
+    "macro_f1": 0.604271816253383
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 0,
+    "setting": "S90",
+    "method": "Affine",
+    "correct": 291,
+    "total": 329,
+    "macro_f1": 0.8638793487041908
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 0,
+    "setting": "S90",
+    "method": "TENT",
+    "correct": 249,
+    "total": 329,
+    "macro_f1": 0.7108772958730558
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 0,
+    "setting": "S90",
+    "method": "SHOT-IM",
+    "correct": 278,
+    "total": 329,
+    "macro_f1": 0.7973436993845159
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 0,
+    "setting": "S90",
+    "method": "JORA",
+    "correct": 279,
+    "total": 329,
+    "macro_f1": 0.799663601704418
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 0,
+    "setting": "S180",
+    "method": "Affine",
+    "correct": 315,
+    "total": 329,
+    "macro_f1": 0.9564814814814815
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 0,
+    "setting": "S180",
+    "method": "TENT",
+    "correct": 219,
+    "total": 329,
+    "macro_f1": 0.5933584698165822
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 0,
+    "setting": "S180",
+    "method": "SHOT-IM",
+    "correct": 230,
+    "total": 329,
+    "macro_f1": 0.6514259772686738
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 0,
+    "setting": "S180",
+    "method": "JORA",
+    "correct": 279,
+    "total": 329,
+    "macro_f1": 0.799663601704418
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 1,
+    "setting": "S45",
+    "method": "Affine",
+    "correct": 282,
+    "total": 329,
+    "macro_f1": 0.8095238095238095
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 1,
+    "setting": "S45",
+    "method": "TENT",
+    "correct": 278,
+    "total": 329,
+    "macro_f1": 0.7973436993845159
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 1,
+    "setting": "S45",
+    "method": "SHOT-IM",
+    "correct": 329,
+    "total": 329,
+    "macro_f1": 1.0
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 1,
+    "setting": "S45",
+    "method": "JORA",
+    "correct": 282,
+    "total": 329,
+    "macro_f1": 0.8095238095238095
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 1,
+    "setting": "S60",
+    "method": "Affine",
+    "correct": 282,
+    "total": 329,
+    "macro_f1": 0.8095238095238095
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 1,
+    "setting": "S60",
+    "method": "TENT",
+    "correct": 277,
+    "total": 329,
+    "macro_f1": 0.7942831201258168
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 1,
+    "setting": "S60",
+    "method": "SHOT-IM",
+    "correct": 329,
+    "total": 329,
+    "macro_f1": 1.0
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 1,
+    "setting": "S60",
+    "method": "JORA",
+    "correct": 282,
+    "total": 329,
+    "macro_f1": 0.8095238095238095
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 1,
+    "setting": "S90",
+    "method": "Affine",
+    "correct": 282,
+    "total": 329,
+    "macro_f1": 0.8095238095238095
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 1,
+    "setting": "S90",
+    "method": "TENT",
+    "correct": 280,
+    "total": 329,
+    "macro_f1": 0.8034420289855072
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 1,
+    "setting": "S90",
+    "method": "SHOT-IM",
+    "correct": 329,
+    "total": 329,
+    "macro_f1": 1.0
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 1,
+    "setting": "S90",
+    "method": "JORA",
+    "correct": 282,
+    "total": 329,
+    "macro_f1": 0.8095238095238095
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 1,
+    "setting": "S180",
+    "method": "Affine",
+    "correct": 329,
+    "total": 329,
+    "macro_f1": 1.0
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 1,
+    "setting": "S180",
+    "method": "TENT",
+    "correct": 326,
+    "total": 329,
+    "macro_f1": 0.9908721617116315
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 1,
+    "setting": "S180",
+    "method": "SHOT-IM",
+    "correct": 329,
+    "total": 329,
+    "macro_f1": 1.0
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 1,
+    "setting": "S180",
+    "method": "JORA",
+    "correct": 282,
+    "total": 329,
+    "macro_f1": 0.8095238095238095
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 2,
+    "setting": "S45",
+    "method": "Affine",
+    "correct": 329,
+    "total": 329,
+    "macro_f1": 1.0
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 2,
+    "setting": "S45",
+    "method": "TENT",
+    "correct": 329,
+    "total": 329,
+    "macro_f1": 1.0
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 2,
+    "setting": "S45",
+    "method": "SHOT-IM",
+    "correct": 329,
+    "total": 329,
+    "macro_f1": 1.0
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 2,
+    "setting": "S45",
+    "method": "JORA",
+    "correct": 329,
+    "total": 329,
+    "macro_f1": 1.0
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 2,
+    "setting": "S60",
+    "method": "Affine",
+    "correct": 329,
+    "total": 329,
+    "macro_f1": 1.0
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 2,
+    "setting": "S60",
+    "method": "TENT",
+    "correct": 329,
+    "total": 329,
+    "macro_f1": 1.0
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 2,
+    "setting": "S60",
+    "method": "SHOT-IM",
+    "correct": 329,
+    "total": 329,
+    "macro_f1": 1.0
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 2,
+    "setting": "S60",
+    "method": "JORA",
+    "correct": 329,
+    "total": 329,
+    "macro_f1": 1.0
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 2,
+    "setting": "S90",
+    "method": "Affine",
+    "correct": 329,
+    "total": 329,
+    "macro_f1": 1.0
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 2,
+    "setting": "S90",
+    "method": "TENT",
+    "correct": 325,
+    "total": 329,
+    "macro_f1": 0.9879234217614731
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 2,
+    "setting": "S90",
+    "method": "SHOT-IM",
+    "correct": 329,
+    "total": 329,
+    "macro_f1": 1.0
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 2,
+    "setting": "S90",
+    "method": "JORA",
+    "correct": 329,
+    "total": 329,
+    "macro_f1": 1.0
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 2,
+    "setting": "S180",
+    "method": "Affine",
+    "correct": 329,
+    "total": 329,
+    "macro_f1": 1.0
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 2,
+    "setting": "S180",
+    "method": "TENT",
+    "correct": 313,
+    "total": 329,
+    "macro_f1": 0.9499167499167499
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 2,
+    "setting": "S180",
+    "method": "SHOT-IM",
+    "correct": 329,
+    "total": 329,
+    "macro_f1": 1.0
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 2,
+    "setting": "S180",
+    "method": "JORA",
+    "correct": 329,
+    "total": 329,
+    "macro_f1": 1.0
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 3,
+    "setting": "S45",
+    "method": "Affine",
+    "correct": 278,
+    "total": 329,
+    "macro_f1": 0.7980856502128465
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 3,
+    "setting": "S45",
+    "method": "TENT",
+    "correct": 327,
+    "total": 329,
+    "macro_f1": 0.9938868911408958
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 3,
+    "setting": "S45",
+    "method": "SHOT-IM",
+    "correct": 329,
+    "total": 329,
+    "macro_f1": 1.0
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 3,
+    "setting": "S45",
+    "method": "JORA",
+    "correct": 329,
+    "total": 329,
+    "macro_f1": 1.0
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 3,
+    "setting": "S60",
+    "method": "Affine",
+    "correct": 324,
+    "total": 329,
+    "macro_f1": 0.9847593106020073
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 3,
+    "setting": "S60",
+    "method": "TENT",
+    "correct": 271,
+    "total": 329,
+    "macro_f1": 0.7822717845148118
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 3,
+    "setting": "S60",
+    "method": "SHOT-IM",
+    "correct": 329,
+    "total": 329,
+    "macro_f1": 1.0
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 3,
+    "setting": "S60",
+    "method": "JORA",
+    "correct": 329,
+    "total": 329,
+    "macro_f1": 1.0
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 3,
+    "setting": "S90",
+    "method": "Affine",
+    "correct": 288,
+    "total": 329,
+    "macro_f1": 0.8611027493420871
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 3,
+    "setting": "S90",
+    "method": "TENT",
+    "correct": 273,
+    "total": 329,
+    "macro_f1": 0.7819150961355417
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 3,
+    "setting": "S90",
+    "method": "SHOT-IM",
+    "correct": 329,
+    "total": 329,
+    "macro_f1": 1.0
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 3,
+    "setting": "S90",
+    "method": "JORA",
+    "correct": 329,
+    "total": 329,
+    "macro_f1": 1.0
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 3,
+    "setting": "S180",
+    "method": "Affine",
+    "correct": 326,
+    "total": 329,
+    "macro_f1": 0.9908721617116315
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 3,
+    "setting": "S180",
+    "method": "TENT",
+    "correct": 328,
+    "total": 329,
+    "macro_f1": 0.9969601422912119
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 3,
+    "setting": "S180",
+    "method": "SHOT-IM",
+    "correct": 329,
+    "total": 329,
+    "macro_f1": 1.0
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 3,
+    "setting": "S180",
+    "method": "JORA",
+    "correct": 329,
+    "total": 329,
+    "macro_f1": 1.0
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 4,
+    "setting": "S45",
+    "method": "Affine",
+    "correct": 263,
+    "total": 329,
+    "macro_f1": 0.7579926703315009
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 4,
+    "setting": "S45",
+    "method": "TENT",
+    "correct": 247,
+    "total": 329,
+    "macro_f1": 0.6860183568894646
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 4,
+    "setting": "S45",
+    "method": "SHOT-IM",
+    "correct": 289,
+    "total": 329,
+    "macro_f1": 0.851535970938956
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 4,
+    "setting": "S45",
+    "method": "JORA",
+    "correct": 300,
+    "total": 329,
+    "macro_f1": 0.9025819708746539
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 4,
+    "setting": "S60",
+    "method": "Affine",
+    "correct": 238,
+    "total": 329,
+    "macro_f1": 0.6379087136652634
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 4,
+    "setting": "S60",
+    "method": "TENT",
+    "correct": 252,
+    "total": 329,
+    "macro_f1": 0.7094599389681358
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 4,
+    "setting": "S60",
+    "method": "SHOT-IM",
+    "correct": 297,
+    "total": 329,
+    "macro_f1": 0.8899861019676687
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 4,
+    "setting": "S60",
+    "method": "JORA",
+    "correct": 257,
+    "total": 329,
+    "macro_f1": 0.7295442298420262
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 4,
+    "setting": "S90",
+    "method": "Affine",
+    "correct": 220,
+    "total": 329,
+    "macro_f1": 0.5747833228238377
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 4,
+    "setting": "S90",
+    "method": "TENT",
+    "correct": 163,
+    "total": 329,
+    "macro_f1": 0.4477442047397865
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 4,
+    "setting": "S90",
+    "method": "SHOT-IM",
+    "correct": 218,
+    "total": 329,
+    "macro_f1": 0.6142775182362101
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 4,
+    "setting": "S90",
+    "method": "JORA",
+    "correct": 227,
+    "total": 329,
+    "macro_f1": 0.6106386999244142
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 4,
+    "setting": "S180",
+    "method": "Affine",
+    "correct": 236,
+    "total": 329,
+    "macro_f1": 0.6248665729070879
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 4,
+    "setting": "S180",
+    "method": "TENT",
+    "correct": 150,
+    "total": 329,
+    "macro_f1": 0.3378002282151903
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 4,
+    "setting": "S180",
+    "method": "SHOT-IM",
+    "correct": 200,
+    "total": 329,
+    "macro_f1": 0.5431612140323216
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 4,
+    "setting": "S180",
+    "method": "JORA",
+    "correct": 226,
+    "total": 329,
+    "macro_f1": 0.6085202280985413
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 5,
+    "setting": "S45",
+    "method": "Affine",
+    "correct": 329,
+    "total": 329,
+    "macro_f1": 1.0
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 5,
+    "setting": "S45",
+    "method": "TENT",
+    "correct": 329,
+    "total": 329,
+    "macro_f1": 1.0
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 5,
+    "setting": "S45",
+    "method": "SHOT-IM",
+    "correct": 329,
+    "total": 329,
+    "macro_f1": 1.0
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 5,
+    "setting": "S45",
+    "method": "JORA",
+    "correct": 328,
+    "total": 329,
+    "macro_f1": 0.9969601422912119
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 5,
+    "setting": "S60",
+    "method": "Affine",
+    "correct": 329,
+    "total": 329,
+    "macro_f1": 1.0
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 5,
+    "setting": "S60",
+    "method": "TENT",
+    "correct": 282,
+    "total": 329,
+    "macro_f1": 0.8095238095238095
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 5,
+    "setting": "S60",
+    "method": "SHOT-IM",
+    "correct": 329,
+    "total": 329,
+    "macro_f1": 1.0
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 5,
+    "setting": "S60",
+    "method": "JORA",
+    "correct": 328,
+    "total": 329,
+    "macro_f1": 0.9969601422912119
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 5,
+    "setting": "S90",
+    "method": "Affine",
+    "correct": 329,
+    "total": 329,
+    "macro_f1": 1.0
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 5,
+    "setting": "S90",
+    "method": "TENT",
+    "correct": 282,
+    "total": 329,
+    "macro_f1": 0.8095238095238095
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 5,
+    "setting": "S90",
+    "method": "SHOT-IM",
+    "correct": 282,
+    "total": 329,
+    "macro_f1": 0.8095238095238095
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 5,
+    "setting": "S90",
+    "method": "JORA",
+    "correct": 328,
+    "total": 329,
+    "macro_f1": 0.9969601422912119
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 5,
+    "setting": "S180",
+    "method": "Affine",
+    "correct": 328,
+    "total": 329,
+    "macro_f1": 0.9969601422912119
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 5,
+    "setting": "S180",
+    "method": "TENT",
+    "correct": 187,
+    "total": 329,
+    "macro_f1": 0.5209452201933404
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 5,
+    "setting": "S180",
+    "method": "SHOT-IM",
+    "correct": 235,
+    "total": 329,
+    "macro_f1": 0.7142857142857143
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 5,
+    "setting": "S180",
+    "method": "JORA",
+    "correct": 328,
+    "total": 329,
+    "macro_f1": 0.9969601422912119
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 6,
+    "setting": "S45",
+    "method": "Affine",
+    "correct": 329,
+    "total": 329,
+    "macro_f1": 1.0
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 6,
+    "setting": "S45",
+    "method": "TENT",
+    "correct": 324,
+    "total": 329,
+    "macro_f1": 0.9849698265847334
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 6,
+    "setting": "S45",
+    "method": "SHOT-IM",
+    "correct": 329,
+    "total": 329,
+    "macro_f1": 1.0
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 6,
+    "setting": "S45",
+    "method": "JORA",
+    "correct": 329,
+    "total": 329,
+    "macro_f1": 1.0
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 6,
+    "setting": "S60",
+    "method": "Affine",
+    "correct": 329,
+    "total": 329,
+    "macro_f1": 1.0
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 6,
+    "setting": "S60",
+    "method": "TENT",
+    "correct": 315,
+    "total": 329,
+    "macro_f1": 0.9583297488783279
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 6,
+    "setting": "S60",
+    "method": "SHOT-IM",
+    "correct": 328,
+    "total": 329,
+    "macro_f1": 0.996960142291212
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 6,
+    "setting": "S60",
+    "method": "JORA",
+    "correct": 329,
+    "total": 329,
+    "macro_f1": 1.0
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 6,
+    "setting": "S90",
+    "method": "Affine",
+    "correct": 329,
+    "total": 329,
+    "macro_f1": 1.0
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 6,
+    "setting": "S90",
+    "method": "TENT",
+    "correct": 317,
+    "total": 329,
+    "macro_f1": 0.9629215699165078
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 6,
+    "setting": "S90",
+    "method": "SHOT-IM",
+    "correct": 329,
+    "total": 329,
+    "macro_f1": 1.0
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 6,
+    "setting": "S90",
+    "method": "JORA",
+    "correct": 329,
+    "total": 329,
+    "macro_f1": 1.0
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 6,
+    "setting": "S180",
+    "method": "Affine",
+    "correct": 328,
+    "total": 329,
+    "macro_f1": 0.9969601422912119
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 6,
+    "setting": "S180",
+    "method": "TENT",
+    "correct": 322,
+    "total": 329,
+    "macro_f1": 0.9788226518504385
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 6,
+    "setting": "S180",
+    "method": "SHOT-IM",
+    "correct": 306,
+    "total": 329,
+    "macro_f1": 0.9256393059209961
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 6,
+    "setting": "S180",
+    "method": "JORA",
+    "correct": 329,
+    "total": 329,
+    "macro_f1": 1.0
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 7,
+    "setting": "S45",
+    "method": "Affine",
+    "correct": 328,
+    "total": 329,
+    "macro_f1": 0.9969601422912119
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 7,
+    "setting": "S45",
+    "method": "TENT",
+    "correct": 319,
+    "total": 329,
+    "macro_f1": 0.9696015875332763
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 7,
+    "setting": "S45",
+    "method": "SHOT-IM",
+    "correct": 328,
+    "total": 329,
+    "macro_f1": 0.9969601422912119
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 7,
+    "setting": "S45",
+    "method": "JORA",
+    "correct": 319,
+    "total": 329,
+    "macro_f1": 0.9693645879404392
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 7,
+    "setting": "S60",
+    "method": "Affine",
+    "correct": 328,
+    "total": 329,
+    "macro_f1": 0.9969601422912119
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 7,
+    "setting": "S60",
+    "method": "TENT",
+    "correct": 320,
+    "total": 329,
+    "macro_f1": 0.9726922021767577
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 7,
+    "setting": "S60",
+    "method": "SHOT-IM",
+    "correct": 328,
+    "total": 329,
+    "macro_f1": 0.9969601422912119
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 7,
+    "setting": "S60",
+    "method": "JORA",
+    "correct": 319,
+    "total": 329,
+    "macro_f1": 0.9693645879404392
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 7,
+    "setting": "S90",
+    "method": "Affine",
+    "correct": 328,
+    "total": 329,
+    "macro_f1": 0.9969601422912119
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 7,
+    "setting": "S90",
+    "method": "TENT",
+    "correct": 325,
+    "total": 329,
+    "macro_f1": 0.9879234217614731
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 7,
+    "setting": "S90",
+    "method": "SHOT-IM",
+    "correct": 328,
+    "total": 329,
+    "macro_f1": 0.9969601422912119
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 7,
+    "setting": "S90",
+    "method": "JORA",
+    "correct": 319,
+    "total": 329,
+    "macro_f1": 0.9693645879404392
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 7,
+    "setting": "S180",
+    "method": "Affine",
+    "correct": 323,
+    "total": 329,
+    "macro_f1": 0.9816883116883116
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 7,
+    "setting": "S180",
+    "method": "TENT",
+    "correct": 324,
+    "total": 329,
+    "macro_f1": 0.9847593106020073
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 7,
+    "setting": "S180",
+    "method": "SHOT-IM",
+    "correct": 329,
+    "total": 329,
+    "macro_f1": 1.0
+  },
+  {
+    "dataset": "xd_DSADS_multi",
+    "fold": 7,
+    "setting": "S180",
+    "method": "JORA",
+    "correct": 319,
+    "total": 329,
+    "macro_f1": 0.9693645879404392
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 0,
+    "setting": "S45",
+    "method": "Affine",
+    "correct": 2401,
+    "total": 2461,
+    "macro_f1": 0.9086751551828155
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 0,
+    "setting": "S45",
+    "method": "TENT",
+    "correct": 2139,
+    "total": 2461,
+    "macro_f1": 0.6217696602886834
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 0,
+    "setting": "S45",
+    "method": "SHOT-IM",
+    "correct": 379,
+    "total": 2461,
+    "macro_f1": 0.17768135788640074
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 0,
+    "setting": "S45",
+    "method": "JORA",
+    "correct": 2099,
+    "total": 2461,
+    "macro_f1": 0.7434755582175566
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 0,
+    "setting": "S60",
+    "method": "Affine",
+    "correct": 2389,
+    "total": 2461,
+    "macro_f1": 0.7349974349112731
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 0,
+    "setting": "S60",
+    "method": "TENT",
+    "correct": 2202,
+    "total": 2461,
+    "macro_f1": 0.5289541874900091
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 0,
+    "setting": "S60",
+    "method": "SHOT-IM",
+    "correct": 582,
+    "total": 2461,
+    "macro_f1": 0.16690462275371853
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 0,
+    "setting": "S60",
+    "method": "JORA",
+    "correct": 2401,
+    "total": 2461,
+    "macro_f1": 0.8583081033798736
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 0,
+    "setting": "S90",
+    "method": "Affine",
+    "correct": 2269,
+    "total": 2461,
+    "macro_f1": 0.5705285360817923
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 0,
+    "setting": "S90",
+    "method": "TENT",
+    "correct": 2117,
+    "total": 2461,
+    "macro_f1": 0.4904098909472873
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 0,
+    "setting": "S90",
+    "method": "SHOT-IM",
+    "correct": 788,
+    "total": 2461,
+    "macro_f1": 0.23463838750577834
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 0,
+    "setting": "S90",
+    "method": "JORA",
+    "correct": 2409,
+    "total": 2461,
+    "macro_f1": 0.8618729000134335
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 0,
+    "setting": "S180",
+    "method": "Affine",
+    "correct": 2219,
+    "total": 2461,
+    "macro_f1": 0.628889999805245
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 0,
+    "setting": "S180",
+    "method": "TENT",
+    "correct": 931,
+    "total": 2461,
+    "macro_f1": 0.106873094917073
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 0,
+    "setting": "S180",
+    "method": "SHOT-IM",
+    "correct": 821,
+    "total": 2461,
+    "macro_f1": 0.2777106726349385
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 0,
+    "setting": "S180",
+    "method": "JORA",
+    "correct": 2407,
+    "total": 2461,
+    "macro_f1": 0.8609120026834389
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 1,
+    "setting": "S45",
+    "method": "Affine",
+    "correct": 162,
+    "total": 1208,
+    "macro_f1": 0.29793137736136704
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 1,
+    "setting": "S45",
+    "method": "TENT",
+    "correct": 211,
+    "total": 1208,
+    "macro_f1": 0.2790919333744658
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 1,
+    "setting": "S45",
+    "method": "SHOT-IM",
+    "correct": 158,
+    "total": 1208,
+    "macro_f1": 0.2873475332934426
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 1,
+    "setting": "S45",
+    "method": "JORA",
+    "correct": 1177,
+    "total": 1208,
+    "macro_f1": 0.8682480226798811
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 1,
+    "setting": "S60",
+    "method": "Affine",
+    "correct": 123,
+    "total": 1208,
+    "macro_f1": 0.24528056750318586
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 1,
+    "setting": "S60",
+    "method": "TENT",
+    "correct": 181,
+    "total": 1208,
+    "macro_f1": 0.2725156935774324
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 1,
+    "setting": "S60",
+    "method": "SHOT-IM",
+    "correct": 180,
+    "total": 1208,
+    "macro_f1": 0.2871813657575011
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 1,
+    "setting": "S60",
+    "method": "JORA",
+    "correct": 1193,
+    "total": 1208,
+    "macro_f1": 0.8570797085191428
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 1,
+    "setting": "S90",
+    "method": "Affine",
+    "correct": 474,
+    "total": 1208,
+    "macro_f1": 0.1921471035432958
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 1,
+    "setting": "S90",
+    "method": "TENT",
+    "correct": 141,
+    "total": 1208,
+    "macro_f1": 0.13526515747896742
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 1,
+    "setting": "S90",
+    "method": "SHOT-IM",
+    "correct": 143,
+    "total": 1208,
+    "macro_f1": 0.13381969659842732
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 1,
+    "setting": "S90",
+    "method": "JORA",
+    "correct": 1193,
+    "total": 1208,
+    "macro_f1": 0.8543049143909653
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 1,
+    "setting": "S180",
+    "method": "Affine",
+    "correct": 1004,
+    "total": 1208,
+    "macro_f1": 0.4816473880387634
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 1,
+    "setting": "S180",
+    "method": "TENT",
+    "correct": 854,
+    "total": 1208,
+    "macro_f1": 0.22259490717106842
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 1,
+    "setting": "S180",
+    "method": "SHOT-IM",
+    "correct": 961,
+    "total": 1208,
+    "macro_f1": 0.4414379556373912
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 1,
+    "setting": "S180",
+    "method": "JORA",
+    "correct": 1193,
+    "total": 1208,
+    "macro_f1": 0.8543049143909653
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 2,
+    "setting": "S45",
+    "method": "Affine",
+    "correct": 1671,
+    "total": 1937,
+    "macro_f1": 0.6128915281686352
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 2,
+    "setting": "S45",
+    "method": "TENT",
+    "correct": 1624,
+    "total": 1937,
+    "macro_f1": 0.5936843240365254
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 2,
+    "setting": "S45",
+    "method": "SHOT-IM",
+    "correct": 490,
+    "total": 1937,
+    "macro_f1": 0.4323765350696395
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 2,
+    "setting": "S45",
+    "method": "JORA",
+    "correct": 1739,
+    "total": 1937,
+    "macro_f1": 0.687275134630637
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 2,
+    "setting": "S60",
+    "method": "Affine",
+    "correct": 1628,
+    "total": 1937,
+    "macro_f1": 0.4705508755240757
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 2,
+    "setting": "S60",
+    "method": "TENT",
+    "correct": 1373,
+    "total": 1937,
+    "macro_f1": 0.45055006656926555
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 2,
+    "setting": "S60",
+    "method": "SHOT-IM",
+    "correct": 603,
+    "total": 1937,
+    "macro_f1": 0.4179026135797277
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 2,
+    "setting": "S60",
+    "method": "JORA",
+    "correct": 1803,
+    "total": 1937,
+    "macro_f1": 0.754016511985178
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 2,
+    "setting": "S90",
+    "method": "Affine",
+    "correct": 1573,
+    "total": 1937,
+    "macro_f1": 0.3703433684662231
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 2,
+    "setting": "S90",
+    "method": "TENT",
+    "correct": 1440,
+    "total": 1937,
+    "macro_f1": 0.3764738184258337
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 2,
+    "setting": "S90",
+    "method": "SHOT-IM",
+    "correct": 589,
+    "total": 1937,
+    "macro_f1": 0.28233446831689357
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 2,
+    "setting": "S90",
+    "method": "JORA",
+    "correct": 1797,
+    "total": 1937,
+    "macro_f1": 0.7851065599978291
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 2,
+    "setting": "S180",
+    "method": "Affine",
+    "correct": 1746,
+    "total": 1937,
+    "macro_f1": 0.6514865294034016
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 2,
+    "setting": "S180",
+    "method": "TENT",
+    "correct": 293,
+    "total": 1937,
+    "macro_f1": 0.13091434182143652
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 2,
+    "setting": "S180",
+    "method": "SHOT-IM",
+    "correct": 359,
+    "total": 1937,
+    "macro_f1": 0.3114195668099783
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 2,
+    "setting": "S180",
+    "method": "JORA",
+    "correct": 1795,
+    "total": 1937,
+    "macro_f1": 0.7815611050211825
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 3,
+    "setting": "S45",
+    "method": "Affine",
+    "correct": 1046,
+    "total": 1189,
+    "macro_f1": 0.48301697253637194
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 3,
+    "setting": "S45",
+    "method": "TENT",
+    "correct": 749,
+    "total": 1189,
+    "macro_f1": 0.3889319823017762
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 3,
+    "setting": "S45",
+    "method": "SHOT-IM",
+    "correct": 777,
+    "total": 1189,
+    "macro_f1": 0.29084110359569265
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 3,
+    "setting": "S45",
+    "method": "JORA",
+    "correct": 1153,
+    "total": 1189,
+    "macro_f1": 0.8994115597543154
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 3,
+    "setting": "S60",
+    "method": "Affine",
+    "correct": 990,
+    "total": 1189,
+    "macro_f1": 0.4185876449216495
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 3,
+    "setting": "S60",
+    "method": "TENT",
+    "correct": 634,
+    "total": 1189,
+    "macro_f1": 0.26375463569809465
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 3,
+    "setting": "S60",
+    "method": "SHOT-IM",
+    "correct": 511,
+    "total": 1189,
+    "macro_f1": 0.21615846999436905
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 3,
+    "setting": "S60",
+    "method": "JORA",
+    "correct": 1153,
+    "total": 1189,
+    "macro_f1": 0.8994115597543154
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 3,
+    "setting": "S90",
+    "method": "Affine",
+    "correct": 654,
+    "total": 1189,
+    "macro_f1": 0.26788069141391674
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 3,
+    "setting": "S90",
+    "method": "TENT",
+    "correct": 714,
+    "total": 1189,
+    "macro_f1": 0.29771164965030733
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 3,
+    "setting": "S90",
+    "method": "SHOT-IM",
+    "correct": 712,
+    "total": 1189,
+    "macro_f1": 0.3412645531585415
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 3,
+    "setting": "S90",
+    "method": "JORA",
+    "correct": 1153,
+    "total": 1189,
+    "macro_f1": 0.8994115597543154
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 3,
+    "setting": "S180",
+    "method": "Affine",
+    "correct": 1044,
+    "total": 1189,
+    "macro_f1": 0.5041005920785052
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 3,
+    "setting": "S180",
+    "method": "TENT",
+    "correct": 1017,
+    "total": 1189,
+    "macro_f1": 0.5158171655136589
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 3,
+    "setting": "S180",
+    "method": "SHOT-IM",
+    "correct": 449,
+    "total": 1189,
+    "macro_f1": 0.19370455023748365
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 3,
+    "setting": "S180",
+    "method": "JORA",
+    "correct": 1153,
+    "total": 1189,
+    "macro_f1": 0.8994115597543154
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 4,
+    "setting": "S45",
+    "method": "Affine",
+    "correct": 1976,
+    "total": 1997,
+    "macro_f1": 0.9443095682068197
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 4,
+    "setting": "S45",
+    "method": "TENT",
+    "correct": 846,
+    "total": 1997,
+    "macro_f1": 0.6207633477722165
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 4,
+    "setting": "S45",
+    "method": "SHOT-IM",
+    "correct": 254,
+    "total": 1997,
+    "macro_f1": 0.19513101226812787
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 4,
+    "setting": "S45",
+    "method": "JORA",
+    "correct": 1975,
+    "total": 1997,
+    "macro_f1": 0.9266941035573911
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 4,
+    "setting": "S60",
+    "method": "Affine",
+    "correct": 1947,
+    "total": 1997,
+    "macro_f1": 0.9161385099038837
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 4,
+    "setting": "S60",
+    "method": "TENT",
+    "correct": 809,
+    "total": 1997,
+    "macro_f1": 0.5917441132967117
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 4,
+    "setting": "S60",
+    "method": "SHOT-IM",
+    "correct": 121,
+    "total": 1997,
+    "macro_f1": 0.22683630233093796
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 4,
+    "setting": "S60",
+    "method": "JORA",
+    "correct": 1975,
+    "total": 1997,
+    "macro_f1": 0.9266941035573911
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 4,
+    "setting": "S90",
+    "method": "Affine",
+    "correct": 1813,
+    "total": 1997,
+    "macro_f1": 0.8282451399776382
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 4,
+    "setting": "S90",
+    "method": "TENT",
+    "correct": 1845,
+    "total": 1997,
+    "macro_f1": 0.8225992949816312
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 4,
+    "setting": "S90",
+    "method": "SHOT-IM",
+    "correct": 220,
+    "total": 1997,
+    "macro_f1": 0.11678655803413061
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 4,
+    "setting": "S90",
+    "method": "JORA",
+    "correct": 1986,
+    "total": 1997,
+    "macro_f1": 0.9930829658396814
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 4,
+    "setting": "S180",
+    "method": "Affine",
+    "correct": 1815,
+    "total": 1997,
+    "macro_f1": 0.6875041135296962
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 4,
+    "setting": "S180",
+    "method": "TENT",
+    "correct": 727,
+    "total": 1997,
+    "macro_f1": 0.512886562128177
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 4,
+    "setting": "S180",
+    "method": "SHOT-IM",
+    "correct": 288,
+    "total": 1997,
+    "macro_f1": 0.18684816721159953
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 4,
+    "setting": "S180",
+    "method": "JORA",
+    "correct": 1985,
+    "total": 1997,
+    "macro_f1": 0.9927562742465834
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 5,
+    "setting": "S45",
+    "method": "Affine",
+    "correct": 2218,
+    "total": 2324,
+    "macro_f1": 0.6705149261505229
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 5,
+    "setting": "S45",
+    "method": "TENT",
+    "correct": 2212,
+    "total": 2324,
+    "macro_f1": 0.7923752993476901
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 5,
+    "setting": "S45",
+    "method": "SHOT-IM",
+    "correct": 1973,
+    "total": 2324,
+    "macro_f1": 0.6674698715505762
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 5,
+    "setting": "S45",
+    "method": "JORA",
+    "correct": 2248,
+    "total": 2324,
+    "macro_f1": 0.8540975279345824
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 5,
+    "setting": "S60",
+    "method": "Affine",
+    "correct": 2190,
+    "total": 2324,
+    "macro_f1": 0.6576068255037673
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 5,
+    "setting": "S60",
+    "method": "TENT",
+    "correct": 2150,
+    "total": 2324,
+    "macro_f1": 0.6993742238899889
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 5,
+    "setting": "S60",
+    "method": "SHOT-IM",
+    "correct": 1769,
+    "total": 2324,
+    "macro_f1": 0.5853981825503608
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 5,
+    "setting": "S60",
+    "method": "JORA",
+    "correct": 2267,
+    "total": 2324,
+    "macro_f1": 0.8559783769237717
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 5,
+    "setting": "S90",
+    "method": "Affine",
+    "correct": 1894,
+    "total": 2324,
+    "macro_f1": 0.5049240307337424
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 5,
+    "setting": "S90",
+    "method": "TENT",
+    "correct": 1822,
+    "total": 2324,
+    "macro_f1": 0.43454034177439244
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 5,
+    "setting": "S90",
+    "method": "SHOT-IM",
+    "correct": 1827,
+    "total": 2324,
+    "macro_f1": 0.5230780284217817
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 5,
+    "setting": "S90",
+    "method": "JORA",
+    "correct": 2296,
+    "total": 2324,
+    "macro_f1": 0.8700231062144119
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 5,
+    "setting": "S180",
+    "method": "Affine",
+    "correct": 1438,
+    "total": 2324,
+    "macro_f1": 0.48656257427603455
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 5,
+    "setting": "S180",
+    "method": "TENT",
+    "correct": 1987,
+    "total": 2324,
+    "macro_f1": 0.5043221019118044
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 5,
+    "setting": "S180",
+    "method": "SHOT-IM",
+    "correct": 926,
+    "total": 2324,
+    "macro_f1": 0.41493429557794465
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 5,
+    "setting": "S180",
+    "method": "JORA",
+    "correct": 2296,
+    "total": 2324,
+    "macro_f1": 0.8700231062144119
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 6,
+    "setting": "S45",
+    "method": "Affine",
+    "correct": 1195,
+    "total": 2180,
+    "macro_f1": 0.33203735103183785
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 6,
+    "setting": "S45",
+    "method": "TENT",
+    "correct": 2012,
+    "total": 2180,
+    "macro_f1": 0.4812115264076242
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 6,
+    "setting": "S45",
+    "method": "SHOT-IM",
+    "correct": 0,
+    "total": 2180,
+    "macro_f1": 0.0
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 6,
+    "setting": "S45",
+    "method": "JORA",
+    "correct": 2098,
+    "total": 2180,
+    "macro_f1": 0.6776836277511468
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 6,
+    "setting": "S60",
+    "method": "Affine",
+    "correct": 1433,
+    "total": 2180,
+    "macro_f1": 0.42717393581124913
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 6,
+    "setting": "S60",
+    "method": "TENT",
+    "correct": 1925,
+    "total": 2180,
+    "macro_f1": 0.44957728171423605
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 6,
+    "setting": "S60",
+    "method": "SHOT-IM",
+    "correct": 0,
+    "total": 2180,
+    "macro_f1": 0.0
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 6,
+    "setting": "S60",
+    "method": "JORA",
+    "correct": 2097,
+    "total": 2180,
+    "macro_f1": 0.6720004097934925
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 6,
+    "setting": "S90",
+    "method": "Affine",
+    "correct": 1336,
+    "total": 2180,
+    "macro_f1": 0.3297311806934724
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 6,
+    "setting": "S90",
+    "method": "TENT",
+    "correct": 1498,
+    "total": 2180,
+    "macro_f1": 0.3912820149696327
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 6,
+    "setting": "S90",
+    "method": "SHOT-IM",
+    "correct": 0,
+    "total": 2180,
+    "macro_f1": 0.0
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 6,
+    "setting": "S90",
+    "method": "JORA",
+    "correct": 2134,
+    "total": 2180,
+    "macro_f1": 0.6990237626394112
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 6,
+    "setting": "S180",
+    "method": "Affine",
+    "correct": 1047,
+    "total": 2180,
+    "macro_f1": 0.28913939315071463
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 6,
+    "setting": "S180",
+    "method": "TENT",
+    "correct": 540,
+    "total": 2180,
+    "macro_f1": 0.14934262206744228
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 6,
+    "setting": "S180",
+    "method": "SHOT-IM",
+    "correct": 579,
+    "total": 2180,
+    "macro_f1": 0.11077393355874368
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 6,
+    "setting": "S180",
+    "method": "JORA",
+    "correct": 2134,
+    "total": 2180,
+    "macro_f1": 0.6990237626394112
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 7,
+    "setting": "S45",
+    "method": "Affine",
+    "correct": 1459,
+    "total": 2036,
+    "macro_f1": 0.5167094174120869
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 7,
+    "setting": "S45",
+    "method": "TENT",
+    "correct": 1937,
+    "total": 2036,
+    "macro_f1": 0.6194240908982849
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 7,
+    "setting": "S45",
+    "method": "SHOT-IM",
+    "correct": 186,
+    "total": 2036,
+    "macro_f1": 0.14702382481482085
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 7,
+    "setting": "S45",
+    "method": "JORA",
+    "correct": 1778,
+    "total": 2036,
+    "macro_f1": 0.4457565238236518
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 7,
+    "setting": "S60",
+    "method": "Affine",
+    "correct": 1316,
+    "total": 2036,
+    "macro_f1": 0.4831289062724427
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 7,
+    "setting": "S60",
+    "method": "TENT",
+    "correct": 1879,
+    "total": 2036,
+    "macro_f1": 0.5557236446274973
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 7,
+    "setting": "S60",
+    "method": "SHOT-IM",
+    "correct": 185,
+    "total": 2036,
+    "macro_f1": 0.10285283130957866
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 7,
+    "setting": "S60",
+    "method": "JORA",
+    "correct": 1972,
+    "total": 2036,
+    "macro_f1": 0.8925608005439937
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 7,
+    "setting": "S90",
+    "method": "Affine",
+    "correct": 795,
+    "total": 2036,
+    "macro_f1": 0.40012129750483844
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 7,
+    "setting": "S90",
+    "method": "TENT",
+    "correct": 1825,
+    "total": 2036,
+    "macro_f1": 0.4711630870176068
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 7,
+    "setting": "S90",
+    "method": "SHOT-IM",
+    "correct": 93,
+    "total": 2036,
+    "macro_f1": 0.1421406954906655
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 7,
+    "setting": "S90",
+    "method": "JORA",
+    "correct": 1972,
+    "total": 2036,
+    "macro_f1": 0.8925608005439937
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 7,
+    "setting": "S180",
+    "method": "Affine",
+    "correct": 386,
+    "total": 2036,
+    "macro_f1": 0.34966250873867605
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 7,
+    "setting": "S180",
+    "method": "TENT",
+    "correct": 1816,
+    "total": 2036,
+    "macro_f1": 0.4970271932842059
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 7,
+    "setting": "S180",
+    "method": "SHOT-IM",
+    "correct": 327,
+    "total": 2036,
+    "macro_f1": 0.08857036386488658
+  },
+  {
+    "dataset": "xd_HARTH_multi",
+    "fold": 7,
+    "setting": "S180",
+    "method": "JORA",
+    "correct": 1973,
+    "total": 2036,
+    "macro_f1": 0.8929542748306074
+  },
+  {
+    "dataset": "xd_Opportunity_multi",
+    "fold": 0,
+    "setting": "S45",
+    "method": "Affine",
+    "correct": 344,
+    "total": 516,
+    "macro_f1": 0.7247410831295493
+  },
+  {
+    "dataset": "xd_Opportunity_multi",
+    "fold": 0,
+    "setting": "S45",
+    "method": "TENT",
+    "correct": 263,
+    "total": 516,
+    "macro_f1": 0.469347735835773
+  },
+  {
+    "dataset": "xd_Opportunity_multi",
+    "fold": 0,
+    "setting": "S45",
+    "method": "SHOT-IM",
+    "correct": 344,
+    "total": 516,
+    "macro_f1": 0.6050659351241978
+  },
+  {
+    "dataset": "xd_Opportunity_multi",
+    "fold": 0,
+    "setting": "S45",
+    "method": "JORA",
+    "correct": 279,
+    "total": 516,
+    "macro_f1": 0.506884027397564
+  },
+  {
+    "dataset": "xd_Opportunity_multi",
+    "fold": 0,
+    "setting": "S60",
+    "method": "Affine",
+    "correct": 345,
+    "total": 516,
+    "macro_f1": 0.6971667462090246
+  },
+  {
+    "dataset": "xd_Opportunity_multi",
+    "fold": 0,
+    "setting": "S60",
+    "method": "TENT",
+    "correct": 261,
+    "total": 516,
+    "macro_f1": 0.4698515538010954
+  },
+  {
+    "dataset": "xd_Opportunity_multi",
+    "fold": 0,
+    "setting": "S60",
+    "method": "SHOT-IM",
+    "correct": 352,
+    "total": 516,
+    "macro_f1": 0.6183762555856702
+  },
+  {
+    "dataset": "xd_Opportunity_multi",
+    "fold": 0,
+    "setting": "S60",
+    "method": "JORA",
+    "correct": 279,
+    "total": 516,
+    "macro_f1": 0.506884027397564
+  },
+  {
+    "dataset": "xd_Opportunity_multi",
+    "fold": 0,
+    "setting": "S90",
+    "method": "Affine",
+    "correct": 354,
+    "total": 516,
+    "macro_f1": 0.6453569943878611
+  },
+  {
+    "dataset": "xd_Opportunity_multi",
+    "fold": 0,
+    "setting": "S90",
+    "method": "TENT",
+    "correct": 254,
+    "total": 516,
+    "macro_f1": 0.4669996175397771
+  },
+  {
+    "dataset": "xd_Opportunity_multi",
+    "fold": 0,
+    "setting": "S90",
+    "method": "SHOT-IM",
+    "correct": 282,
+    "total": 516,
+    "macro_f1": 0.5189853927514599
+  },
+  {
+    "dataset": "xd_Opportunity_multi",
+    "fold": 0,
+    "setting": "S90",
+    "method": "JORA",
+    "correct": 217,
+    "total": 516,
+    "macro_f1": 0.450978590939591
+  },
+  {
+    "dataset": "xd_Opportunity_multi",
+    "fold": 0,
+    "setting": "S180",
+    "method": "Affine",
+    "correct": 375,
+    "total": 516,
+    "macro_f1": 0.7202682925679005
+  },
+  {
+    "dataset": "xd_Opportunity_multi",
+    "fold": 0,
+    "setting": "S180",
+    "method": "TENT",
+    "correct": 309,
+    "total": 516,
+    "macro_f1": 0.579453699667119
+  },
+  {
+    "dataset": "xd_Opportunity_multi",
+    "fold": 0,
+    "setting": "S180",
+    "method": "SHOT-IM",
+    "correct": 327,
+    "total": 516,
+    "macro_f1": 0.5848949002847575
+  },
+  {
+    "dataset": "xd_Opportunity_multi",
+    "fold": 0,
+    "setting": "S180",
+    "method": "JORA",
+    "correct": 226,
+    "total": 516,
+    "macro_f1": 0.4621919214970333
+  },
+  {
+    "dataset": "xd_Opportunity_multi",
+    "fold": 1,
+    "setting": "S45",
+    "method": "Affine",
+    "correct": 472,
+    "total": 544,
+    "macro_f1": 0.8907531602765817
+  },
+  {
+    "dataset": "xd_Opportunity_multi",
+    "fold": 1,
+    "setting": "S45",
+    "method": "TENT",
+    "correct": 478,
+    "total": 544,
+    "macro_f1": 0.900104457608518
+  },
+  {
+    "dataset": "xd_Opportunity_multi",
+    "fold": 1,
+    "setting": "S45",
+    "method": "SHOT-IM",
+    "correct": 463,
+    "total": 544,
+    "macro_f1": 0.7751236548266035
+  },
+  {
+    "dataset": "xd_Opportunity_multi",
+    "fold": 1,
+    "setting": "S45",
+    "method": "JORA",
+    "correct": 464,
+    "total": 544,
+    "macro_f1": 0.8862642873094179
+  },
+  {
+    "dataset": "xd_Opportunity_multi",
+    "fold": 1,
+    "setting": "S60",
+    "method": "Affine",
+    "correct": 470,
+    "total": 544,
+    "macro_f1": 0.8872525555456374
+  },
+  {
+    "dataset": "xd_Opportunity_multi",
+    "fold": 1,
+    "setting": "S60",
+    "method": "TENT",
+    "correct": 468,
+    "total": 544,
+    "macro_f1": 0.8891516122443934
+  },
+  {
+    "dataset": "xd_Opportunity_multi",
+    "fold": 1,
+    "setting": "S60",
+    "method": "SHOT-IM",
+    "correct": 505,
+    "total": 544,
+    "macro_f1": 0.9267069760877811
+  },
+  {
+    "dataset": "xd_Opportunity_multi",
+    "fold": 1,
+    "setting": "S60",
+    "method": "JORA",
+    "correct": 493,
+    "total": 544,
+    "macro_f1": 0.9174330805838885
+  },
+  {
+    "dataset": "xd_Opportunity_multi",
+    "fold": 1,
+    "setting": "S90",
+    "method": "Affine",
+    "correct": 477,
+    "total": 544,
+    "macro_f1": 0.8994160414618897
+  },
+  {
+    "dataset": "xd_Opportunity_multi",
+    "fold": 1,
+    "setting": "S90",
+    "method": "TENT",
+    "correct": 452,
+    "total": 544,
+    "macro_f1": 0.8704871834836185
+  },
+  {
+    "dataset": "xd_Opportunity_multi",
+    "fold": 1,
+    "setting": "S90",
+    "method": "SHOT-IM",
+    "correct": 498,
+    "total": 544,
+    "macro_f1": 0.9222066283128755
+  },
+  {
+    "dataset": "xd_Opportunity_multi",
+    "fold": 1,
+    "setting": "S90",
+    "method": "JORA",
+    "correct": 495,
+    "total": 544,
+    "macro_f1": 0.9197043730257375
+  },
+  {
+    "dataset": "xd_Opportunity_multi",
+    "fold": 1,
+    "setting": "S180",
+    "method": "Affine",
+    "correct": 482,
+    "total": 544,
+    "macro_f1": 0.9055621964242654
+  },
+  {
+    "dataset": "xd_Opportunity_multi",
+    "fold": 1,
+    "setting": "S180",
+    "method": "TENT",
+    "correct": 351,
+    "total": 544,
+    "macro_f1": 0.6918085879467931
+  },
+  {
+    "dataset": "xd_Opportunity_multi",
+    "fold": 1,
+    "setting": "S180",
+    "method": "SHOT-IM",
+    "correct": 504,
+    "total": 544,
+    "macro_f1": 0.9312919165780693
+  },
+  {
+    "dataset": "xd_Opportunity_multi",
+    "fold": 1,
+    "setting": "S180",
+    "method": "JORA",
+    "correct": 495,
+    "total": 544,
+    "macro_f1": 0.9197043730257375
+  },
+  {
+    "dataset": "xd_Opportunity_multi",
+    "fold": 2,
+    "setting": "S45",
+    "method": "Affine",
+    "correct": 329,
+    "total": 345,
+    "macro_f1": 0.940908601537325
+  },
+  {
+    "dataset": "xd_Opportunity_multi",
+    "fold": 2,
+    "setting": "S45",
+    "method": "TENT",
+    "correct": 322,
+    "total": 345,
+    "macro_f1": 0.9279186325925666
+  },
+  {
+    "dataset": "xd_Opportunity_multi",
+    "fold": 2,
+    "setting": "S45",
+    "method": "SHOT-IM",
+    "correct": 273,
+    "total": 345,
+    "macro_f1": 0.8034727533203356
+  },
+  {
+    "dataset": "xd_Opportunity_multi",
+    "fold": 2,
+    "setting": "S45",
+    "method": "JORA",
+    "correct": 335,
+    "total": 345,
+    "macro_f1": 0.969668458781362
+  },
+  {
+    "dataset": "xd_Opportunity_multi",
+    "fold": 2,
+    "setting": "S60",
+    "method": "Affine",
+    "correct": 329,
+    "total": 345,
+    "macro_f1": 0.9392944883797589
+  },
+  {
+    "dataset": "xd_Opportunity_multi",
+    "fold": 2,
+    "setting": "S60",
+    "method": "TENT",
+    "correct": 327,
+    "total": 345,
+    "macro_f1": 0.9446173317450863
+  },
+  {
+    "dataset": "xd_Opportunity_multi",
+    "fold": 2,
+    "setting": "S60",
+    "method": "SHOT-IM",
+    "correct": 290,
+    "total": 345,
+    "macro_f1": 0.8379800234325399
+  },
+  {
+    "dataset": "xd_Opportunity_multi",
+    "fold": 2,
+    "setting": "S60",
+    "method": "JORA",
+    "correct": 337,
+    "total": 345,
+    "macro_f1": 0.9733128425541839
+  },
+  {
+    "dataset": "xd_Opportunity_multi",
+    "fold": 2,
+    "setting": "S90",
+    "method": "Affine",
+    "correct": 327,
+    "total": 345,
+    "macro_f1": 0.931120360681972
+  },
+  {
+    "dataset": "xd_Opportunity_multi",
+    "fold": 2,
+    "setting": "S90",
+    "method": "TENT",
+    "correct": 323,
+    "total": 345,
+    "macro_f1": 0.9417644921460115
+  },
+  {
+    "dataset": "xd_Opportunity_multi",
+    "fold": 2,
+    "setting": "S90",
+    "method": "SHOT-IM",
+    "correct": 290,
+    "total": 345,
+    "macro_f1": 0.8386658019168
+  },
+  {
+    "dataset": "xd_Opportunity_multi",
+    "fold": 2,
+    "setting": "S90",
+    "method": "JORA",
+    "correct": 341,
+    "total": 345,
+    "macro_f1": 0.9817012032085561
+  },
+  {
+    "dataset": "xd_Opportunity_multi",
+    "fold": 2,
+    "setting": "S180",
+    "method": "Affine",
+    "correct": 339,
+    "total": 345,
+    "macro_f1": 0.9732404692082112
+  },
+  {
+    "dataset": "xd_Opportunity_multi",
+    "fold": 2,
+    "setting": "S180",
+    "method": "TENT",
+    "correct": 334,
+    "total": 345,
+    "macro_f1": 0.9685364625757987
+  },
+  {
+    "dataset": "xd_Opportunity_multi",
+    "fold": 2,
+    "setting": "S180",
+    "method": "SHOT-IM",
+    "correct": 279,
+    "total": 345,
+    "macro_f1": 0.8184691955878396
+  },
+  {
+    "dataset": "xd_Opportunity_multi",
+    "fold": 2,
+    "setting": "S180",
+    "method": "JORA",
+    "correct": 341,
+    "total": 345,
+    "macro_f1": 0.9817012032085561
+  },
+  {
+    "dataset": "xd_Opportunity_multi",
+    "fold": 3,
+    "setting": "S45",
+    "method": "Affine",
+    "correct": 435,
+    "total": 583,
+    "macro_f1": 0.5670610350494272
+  },
+  {
+    "dataset": "xd_Opportunity_multi",
+    "fold": 3,
+    "setting": "S45",
+    "method": "TENT",
+    "correct": 423,
+    "total": 583,
+    "macro_f1": 0.5744943191798171
+  },
+  {
+    "dataset": "xd_Opportunity_multi",
+    "fold": 3,
+    "setting": "S45",
+    "method": "SHOT-IM",
+    "correct": 173,
+    "total": 583,
+    "macro_f1": 0.422009220993635
+  },
+  {
+    "dataset": "xd_Opportunity_multi",
+    "fold": 3,
+    "setting": "S45",
+    "method": "JORA",
+    "correct": 427,
+    "total": 583,
+    "macro_f1": 0.6024794135432808
+  },
+  {
+    "dataset": "xd_Opportunity_multi",
+    "fold": 3,
+    "setting": "S60",
+    "method": "Affine",
+    "correct": 561,
+    "total": 583,
+    "macro_f1": 0.9430857361636344
+  },
+  {
+    "dataset": "xd_Opportunity_multi",
+    "fold": 3,
+    "setting": "S60",
+    "method": "TENT",
+    "correct": 449,
+    "total": 583,
+    "macro_f1": 0.6971110325318246
+  },
+  {
+    "dataset": "xd_Opportunity_multi",
+    "fold": 3,
+    "setting": "S60",
+    "method": "SHOT-IM",
+    "correct": 465,
+    "total": 583,
+    "macro_f1": 0.841158714211904
+  },
+  {
+    "dataset": "xd_Opportunity_multi",
+    "fold": 3,
+    "setting": "S60",
+    "method": "JORA",
+    "correct": 454,
+    "total": 583,
+    "macro_f1": 0.5999022057516119
+  },
+  {
+    "dataset": "xd_Opportunity_multi",
+    "fold": 3,
+    "setting": "S90",
+    "method": "Affine",
+    "correct": 531,
+    "total": 583,
+    "macro_f1": 0.7336198478219456
+  },
+  {
+    "dataset": "xd_Opportunity_multi",
+    "fold": 3,
+    "setting": "S90",
+    "method": "TENT",
+    "correct": 444,
+    "total": 583,
+    "macro_f1": 0.6829322981761738
+  },
+  {
+    "dataset": "xd_Opportunity_multi",
+    "fold": 3,
+    "setting": "S90",
+    "method": "SHOT-IM",
+    "correct": 438,
+    "total": 583,
+    "macro_f1": 0.7186552950906784
+  },
+  {
+    "dataset": "xd_Opportunity_multi",
+    "fold": 3,
+    "setting": "S90",
+    "method": "JORA",
+    "correct": 457,
+    "total": 583,
+    "macro_f1": 0.5791470060782454
+  },
+  {
+    "dataset": "xd_Opportunity_multi",
+    "fold": 3,
+    "setting": "S180",
+    "method": "Affine",
+    "correct": 528,
+    "total": 583,
+    "macro_f1": 0.6865816311617636
+  },
+  {
+    "dataset": "xd_Opportunity_multi",
+    "fold": 3,
+    "setting": "S180",
+    "method": "TENT",
+    "correct": 368,
+    "total": 583,
+    "macro_f1": 0.5146612972283643
+  },
+  {
+    "dataset": "xd_Opportunity_multi",
+    "fold": 3,
+    "setting": "S180",
+    "method": "SHOT-IM",
+    "correct": 172,
+    "total": 583,
+    "macro_f1": 0.2948090198954586
+  },
+  {
+    "dataset": "xd_Opportunity_multi",
+    "fold": 3,
+    "setting": "S180",
+    "method": "JORA",
+    "correct": 457,
+    "total": 583,
+    "macro_f1": 0.5791470060782454
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 7,
+    "setting": "S45",
+    "method": "Affine",
+    "correct": 124,
+    "total": 191,
+    "macro_f1": 0.515762162950989
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 7,
+    "setting": "S45",
+    "method": "TENT",
+    "correct": 166,
+    "total": 191,
+    "macro_f1": 0.710016199462241
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 7,
+    "setting": "S45",
+    "method": "SHOT-IM",
+    "correct": 182,
+    "total": 191,
+    "macro_f1": 0.8136471374319851
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 7,
+    "setting": "S45",
+    "method": "JORA",
+    "correct": 178,
+    "total": 191,
+    "macro_f1": 0.783714153051406
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 7,
+    "setting": "S60",
+    "method": "Affine",
+    "correct": 123,
+    "total": 191,
+    "macro_f1": 0.5094800041228612
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 7,
+    "setting": "S60",
+    "method": "TENT",
+    "correct": 159,
+    "total": 191,
+    "macro_f1": 0.6669000125272951
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 7,
+    "setting": "S60",
+    "method": "SHOT-IM",
+    "correct": 182,
+    "total": 191,
+    "macro_f1": 0.814801634550182
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 7,
+    "setting": "S60",
+    "method": "JORA",
+    "correct": 178,
+    "total": 191,
+    "macro_f1": 0.783714153051406
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 7,
+    "setting": "S90",
+    "method": "Affine",
+    "correct": 134,
+    "total": 191,
+    "macro_f1": 0.5671746037596325
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 7,
+    "setting": "S90",
+    "method": "TENT",
+    "correct": 133,
+    "total": 191,
+    "macro_f1": 0.5307064957446225
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 7,
+    "setting": "S90",
+    "method": "SHOT-IM",
+    "correct": 175,
+    "total": 191,
+    "macro_f1": 0.7769968294639183
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 7,
+    "setting": "S90",
+    "method": "JORA",
+    "correct": 178,
+    "total": 191,
+    "macro_f1": 0.783714153051406
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 7,
+    "setting": "S180",
+    "method": "Affine",
+    "correct": 142,
+    "total": 191,
+    "macro_f1": 0.5610366126357915
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 7,
+    "setting": "S180",
+    "method": "TENT",
+    "correct": 125,
+    "total": 191,
+    "macro_f1": 0.5749550910558947
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 7,
+    "setting": "S180",
+    "method": "SHOT-IM",
+    "correct": 147,
+    "total": 191,
+    "macro_f1": 0.724870504324758
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 7,
+    "setting": "S180",
+    "method": "JORA",
+    "correct": 178,
+    "total": 191,
+    "macro_f1": 0.783714153051406
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 0,
+    "setting": "S45",
+    "method": "Affine",
+    "correct": 1054,
+    "total": 1190,
+    "macro_f1": 0.9015920483085182
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 0,
+    "setting": "S45",
+    "method": "TENT",
+    "correct": 1090,
+    "total": 1190,
+    "macro_f1": 0.9246102874871042
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 0,
+    "setting": "S45",
+    "method": "SHOT-IM",
+    "correct": 1099,
+    "total": 1190,
+    "macro_f1": 0.9304278537797124
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 0,
+    "setting": "S45",
+    "method": "JORA",
+    "correct": 1070,
+    "total": 1190,
+    "macro_f1": 0.9013612552660631
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 0,
+    "setting": "S60",
+    "method": "Affine",
+    "correct": 1006,
+    "total": 1190,
+    "macro_f1": 0.858838710486929
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 0,
+    "setting": "S60",
+    "method": "TENT",
+    "correct": 1089,
+    "total": 1190,
+    "macro_f1": 0.9208480470717595
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 0,
+    "setting": "S60",
+    "method": "SHOT-IM",
+    "correct": 1109,
+    "total": 1190,
+    "macro_f1": 0.9417573721652778
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 0,
+    "setting": "S60",
+    "method": "JORA",
+    "correct": 1061,
+    "total": 1190,
+    "macro_f1": 0.8901921674268042
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 0,
+    "setting": "S90",
+    "method": "Affine",
+    "correct": 1002,
+    "total": 1190,
+    "macro_f1": 0.8376643810710324
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 0,
+    "setting": "S90",
+    "method": "TENT",
+    "correct": 1093,
+    "total": 1190,
+    "macro_f1": 0.9240013748225093
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 0,
+    "setting": "S90",
+    "method": "SHOT-IM",
+    "correct": 1093,
+    "total": 1190,
+    "macro_f1": 0.9218751867136427
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 0,
+    "setting": "S90",
+    "method": "JORA",
+    "correct": 1068,
+    "total": 1190,
+    "macro_f1": 0.8994417209784504
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 0,
+    "setting": "S180",
+    "method": "Affine",
+    "correct": 944,
+    "total": 1190,
+    "macro_f1": 0.7836220711494492
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 0,
+    "setting": "S180",
+    "method": "TENT",
+    "correct": 1039,
+    "total": 1190,
+    "macro_f1": 0.8702496030685036
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 0,
+    "setting": "S180",
+    "method": "SHOT-IM",
+    "correct": 1099,
+    "total": 1190,
+    "macro_f1": 0.9257502107290269
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 0,
+    "setting": "S180",
+    "method": "JORA",
+    "correct": 1068,
+    "total": 1190,
+    "macro_f1": 0.8994417209784504
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 1,
+    "setting": "S45",
+    "method": "Affine",
+    "correct": 872,
+    "total": 1147,
+    "macro_f1": 0.6509748700770557
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 1,
+    "setting": "S45",
+    "method": "TENT",
+    "correct": 935,
+    "total": 1147,
+    "macro_f1": 0.7614237017869439
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 1,
+    "setting": "S45",
+    "method": "SHOT-IM",
+    "correct": 928,
+    "total": 1147,
+    "macro_f1": 0.7532731804849188
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 1,
+    "setting": "S45",
+    "method": "JORA",
+    "correct": 878,
+    "total": 1147,
+    "macro_f1": 0.6748343086723506
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 1,
+    "setting": "S60",
+    "method": "Affine",
+    "correct": 875,
+    "total": 1147,
+    "macro_f1": 0.6579090375397249
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 1,
+    "setting": "S60",
+    "method": "TENT",
+    "correct": 945,
+    "total": 1147,
+    "macro_f1": 0.7739592076872442
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 1,
+    "setting": "S60",
+    "method": "SHOT-IM",
+    "correct": 927,
+    "total": 1147,
+    "macro_f1": 0.7521028773283066
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 1,
+    "setting": "S60",
+    "method": "JORA",
+    "correct": 911,
+    "total": 1147,
+    "macro_f1": 0.7078148126381244
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 1,
+    "setting": "S90",
+    "method": "Affine",
+    "correct": 875,
+    "total": 1147,
+    "macro_f1": 0.6579090375397249
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 1,
+    "setting": "S90",
+    "method": "TENT",
+    "correct": 979,
+    "total": 1147,
+    "macro_f1": 0.8056784978348165
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 1,
+    "setting": "S90",
+    "method": "SHOT-IM",
+    "correct": 927,
+    "total": 1147,
+    "macro_f1": 0.7520994446242073
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 1,
+    "setting": "S90",
+    "method": "JORA",
+    "correct": 920,
+    "total": 1147,
+    "macro_f1": 0.71515102411409
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 1,
+    "setting": "S180",
+    "method": "Affine",
+    "correct": 871,
+    "total": 1147,
+    "macro_f1": 0.6523309297606742
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 1,
+    "setting": "S180",
+    "method": "TENT",
+    "correct": 1030,
+    "total": 1147,
+    "macro_f1": 0.8239425234380482
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 1,
+    "setting": "S180",
+    "method": "SHOT-IM",
+    "correct": 929,
+    "total": 1147,
+    "macro_f1": 0.7547719843981213
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 1,
+    "setting": "S180",
+    "method": "JORA",
+    "correct": 920,
+    "total": 1147,
+    "macro_f1": 0.71515102411409
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 2,
+    "setting": "S45",
+    "method": "Affine",
+    "correct": 1188,
+    "total": 1729,
+    "macro_f1": 0.6534442966917985
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 2,
+    "setting": "S45",
+    "method": "TENT",
+    "correct": 1195,
+    "total": 1729,
+    "macro_f1": 0.641317031441192
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 2,
+    "setting": "S45",
+    "method": "SHOT-IM",
+    "correct": 1550,
+    "total": 1729,
+    "macro_f1": 0.8886081881383657
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 2,
+    "setting": "S45",
+    "method": "JORA",
+    "correct": 1170,
+    "total": 1729,
+    "macro_f1": 0.5976388580933917
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 2,
+    "setting": "S60",
+    "method": "Affine",
+    "correct": 1185,
+    "total": 1729,
+    "macro_f1": 0.6511785455868414
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 2,
+    "setting": "S60",
+    "method": "TENT",
+    "correct": 1128,
+    "total": 1729,
+    "macro_f1": 0.6092824220227229
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 2,
+    "setting": "S60",
+    "method": "SHOT-IM",
+    "correct": 1534,
+    "total": 1729,
+    "macro_f1": 0.8761499721208031
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 2,
+    "setting": "S60",
+    "method": "JORA",
+    "correct": 1148,
+    "total": 1729,
+    "macro_f1": 0.5835324641773062
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 2,
+    "setting": "S90",
+    "method": "Affine",
+    "correct": 1145,
+    "total": 1729,
+    "macro_f1": 0.6006466976648649
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 2,
+    "setting": "S90",
+    "method": "TENT",
+    "correct": 923,
+    "total": 1729,
+    "macro_f1": 0.49772568492543645
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 2,
+    "setting": "S90",
+    "method": "SHOT-IM",
+    "correct": 1523,
+    "total": 1729,
+    "macro_f1": 0.869823222154945
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 2,
+    "setting": "S90",
+    "method": "JORA",
+    "correct": 1216,
+    "total": 1729,
+    "macro_f1": 0.6550439915815247
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 2,
+    "setting": "S180",
+    "method": "Affine",
+    "correct": 1137,
+    "total": 1729,
+    "macro_f1": 0.5894130900580531
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 2,
+    "setting": "S180",
+    "method": "TENT",
+    "correct": 1462,
+    "total": 1729,
+    "macro_f1": 0.8346989483866974
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 2,
+    "setting": "S180",
+    "method": "SHOT-IM",
+    "correct": 1527,
+    "total": 1729,
+    "macro_f1": 0.8750300466470301
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 2,
+    "setting": "S180",
+    "method": "JORA",
+    "correct": 1218,
+    "total": 1729,
+    "macro_f1": 0.6570829583052349
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 3,
+    "setting": "S45",
+    "method": "Affine",
+    "correct": 1084,
+    "total": 1696,
+    "macro_f1": 0.6049116935922879
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 3,
+    "setting": "S45",
+    "method": "TENT",
+    "correct": 1111,
+    "total": 1696,
+    "macro_f1": 0.6321862425055977
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 3,
+    "setting": "S45",
+    "method": "SHOT-IM",
+    "correct": 1238,
+    "total": 1696,
+    "macro_f1": 0.6832982311682388
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 3,
+    "setting": "S45",
+    "method": "JORA",
+    "correct": 1321,
+    "total": 1696,
+    "macro_f1": 0.7690626213131269
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 3,
+    "setting": "S60",
+    "method": "Affine",
+    "correct": 1105,
+    "total": 1696,
+    "macro_f1": 0.6269271189927471
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 3,
+    "setting": "S60",
+    "method": "TENT",
+    "correct": 1088,
+    "total": 1696,
+    "macro_f1": 0.6015216173613726
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 3,
+    "setting": "S60",
+    "method": "SHOT-IM",
+    "correct": 1248,
+    "total": 1696,
+    "macro_f1": 0.6868718195723098
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 3,
+    "setting": "S60",
+    "method": "JORA",
+    "correct": 1251,
+    "total": 1696,
+    "macro_f1": 0.7151768745858489
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 3,
+    "setting": "S90",
+    "method": "Affine",
+    "correct": 1102,
+    "total": 1696,
+    "macro_f1": 0.631459832677355
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 3,
+    "setting": "S90",
+    "method": "TENT",
+    "correct": 1103,
+    "total": 1696,
+    "macro_f1": 0.60783520085995
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 3,
+    "setting": "S90",
+    "method": "SHOT-IM",
+    "correct": 1218,
+    "total": 1696,
+    "macro_f1": 0.6736160898797982
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 3,
+    "setting": "S90",
+    "method": "JORA",
+    "correct": 1136,
+    "total": 1696,
+    "macro_f1": 0.6576483627971351
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 3,
+    "setting": "S180",
+    "method": "Affine",
+    "correct": 1231,
+    "total": 1696,
+    "macro_f1": 0.7371141585553983
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 3,
+    "setting": "S180",
+    "method": "TENT",
+    "correct": 1042,
+    "total": 1696,
+    "macro_f1": 0.5929734327662448
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 3,
+    "setting": "S180",
+    "method": "SHOT-IM",
+    "correct": 1351,
+    "total": 1696,
+    "macro_f1": 0.7885192751460248
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 3,
+    "setting": "S180",
+    "method": "JORA",
+    "correct": 1147,
+    "total": 1696,
+    "macro_f1": 0.6658392376545671
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 4,
+    "setting": "S45",
+    "method": "Affine",
+    "correct": 724,
+    "total": 1228,
+    "macro_f1": 0.5517953607081826
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 4,
+    "setting": "S45",
+    "method": "TENT",
+    "correct": 958,
+    "total": 1228,
+    "macro_f1": 0.7005804451724014
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 4,
+    "setting": "S45",
+    "method": "SHOT-IM",
+    "correct": 947,
+    "total": 1228,
+    "macro_f1": 0.6865604164570024
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 4,
+    "setting": "S45",
+    "method": "JORA",
+    "correct": 956,
+    "total": 1228,
+    "macro_f1": 0.7023232796350911
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 4,
+    "setting": "S60",
+    "method": "Affine",
+    "correct": 709,
+    "total": 1228,
+    "macro_f1": 0.5344406615802431
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 4,
+    "setting": "S60",
+    "method": "TENT",
+    "correct": 955,
+    "total": 1228,
+    "macro_f1": 0.690127071147895
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 4,
+    "setting": "S60",
+    "method": "SHOT-IM",
+    "correct": 957,
+    "total": 1228,
+    "macro_f1": 0.6826695311026365
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 4,
+    "setting": "S60",
+    "method": "JORA",
+    "correct": 956,
+    "total": 1228,
+    "macro_f1": 0.7023232796350911
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 4,
+    "setting": "S90",
+    "method": "Affine",
+    "correct": 693,
+    "total": 1228,
+    "macro_f1": 0.5048230068811587
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 4,
+    "setting": "S90",
+    "method": "TENT",
+    "correct": 955,
+    "total": 1228,
+    "macro_f1": 0.6872721186540959
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 4,
+    "setting": "S90",
+    "method": "SHOT-IM",
+    "correct": 944,
+    "total": 1228,
+    "macro_f1": 0.6699628314728415
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 4,
+    "setting": "S90",
+    "method": "JORA",
+    "correct": 967,
+    "total": 1228,
+    "macro_f1": 0.7113453140578202
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 4,
+    "setting": "S180",
+    "method": "Affine",
+    "correct": 739,
+    "total": 1228,
+    "macro_f1": 0.560932745905102
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 4,
+    "setting": "S180",
+    "method": "TENT",
+    "correct": 952,
+    "total": 1228,
+    "macro_f1": 0.6915109379101511
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 4,
+    "setting": "S180",
+    "method": "SHOT-IM",
+    "correct": 771,
+    "total": 1228,
+    "macro_f1": 0.5189586721477888
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 4,
+    "setting": "S180",
+    "method": "JORA",
+    "correct": 956,
+    "total": 1228,
+    "macro_f1": 0.7002886816287429
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 5,
+    "setting": "S45",
+    "method": "Affine",
+    "correct": 1273,
+    "total": 1648,
+    "macro_f1": 0.7328209634052015
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 5,
+    "setting": "S45",
+    "method": "TENT",
+    "correct": 1460,
+    "total": 1648,
+    "macro_f1": 0.8816198952490015
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 5,
+    "setting": "S45",
+    "method": "SHOT-IM",
+    "correct": 1147,
+    "total": 1648,
+    "macro_f1": 0.6211020834785491
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 5,
+    "setting": "S45",
+    "method": "JORA",
+    "correct": 1346,
+    "total": 1648,
+    "macro_f1": 0.783923287310197
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 5,
+    "setting": "S60",
+    "method": "Affine",
+    "correct": 1051,
+    "total": 1648,
+    "macro_f1": 0.5655727779965559
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 5,
+    "setting": "S60",
+    "method": "TENT",
+    "correct": 1465,
+    "total": 1648,
+    "macro_f1": 0.8850553940961546
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 5,
+    "setting": "S60",
+    "method": "SHOT-IM",
+    "correct": 1110,
+    "total": 1648,
+    "macro_f1": 0.6058014401122913
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 5,
+    "setting": "S60",
+    "method": "JORA",
+    "correct": 1350,
+    "total": 1648,
+    "macro_f1": 0.7891631930748428
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 5,
+    "setting": "S90",
+    "method": "Affine",
+    "correct": 1131,
+    "total": 1648,
+    "macro_f1": 0.6391998068715238
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 5,
+    "setting": "S90",
+    "method": "TENT",
+    "correct": 1471,
+    "total": 1648,
+    "macro_f1": 0.8895895189365233
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 5,
+    "setting": "S90",
+    "method": "SHOT-IM",
+    "correct": 1196,
+    "total": 1648,
+    "macro_f1": 0.6716413609338224
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 5,
+    "setting": "S90",
+    "method": "JORA",
+    "correct": 1345,
+    "total": 1648,
+    "macro_f1": 0.786768896052965
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 5,
+    "setting": "S180",
+    "method": "Affine",
+    "correct": 1534,
+    "total": 1648,
+    "macro_f1": 0.9272654999489965
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 5,
+    "setting": "S180",
+    "method": "TENT",
+    "correct": 1474,
+    "total": 1648,
+    "macro_f1": 0.890728226622478
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 5,
+    "setting": "S180",
+    "method": "SHOT-IM",
+    "correct": 1497,
+    "total": 1648,
+    "macro_f1": 0.8929943505275947
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 5,
+    "setting": "S180",
+    "method": "JORA",
+    "correct": 1302,
+    "total": 1648,
+    "macro_f1": 0.7511570717944147
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 6,
+    "setting": "S45",
+    "method": "Affine",
+    "correct": 1603,
+    "total": 1712,
+    "macro_f1": 0.9352870663994388
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 6,
+    "setting": "S45",
+    "method": "TENT",
+    "correct": 1415,
+    "total": 1712,
+    "macro_f1": 0.7885542970610994
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 6,
+    "setting": "S45",
+    "method": "SHOT-IM",
+    "correct": 1240,
+    "total": 1712,
+    "macro_f1": 0.6820445674471995
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 6,
+    "setting": "S45",
+    "method": "JORA",
+    "correct": 1633,
+    "total": 1712,
+    "macro_f1": 0.9531712435255576
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 6,
+    "setting": "S60",
+    "method": "Affine",
+    "correct": 1600,
+    "total": 1712,
+    "macro_f1": 0.9332654649326735
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 6,
+    "setting": "S60",
+    "method": "TENT",
+    "correct": 1384,
+    "total": 1712,
+    "macro_f1": 0.7646876329316904
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 6,
+    "setting": "S60",
+    "method": "SHOT-IM",
+    "correct": 1259,
+    "total": 1712,
+    "macro_f1": 0.7023709566447351
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 6,
+    "setting": "S60",
+    "method": "JORA",
+    "correct": 1633,
+    "total": 1712,
+    "macro_f1": 0.9531712435255576
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 6,
+    "setting": "S90",
+    "method": "Affine",
+    "correct": 1575,
+    "total": 1712,
+    "macro_f1": 0.9175723461601901
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 6,
+    "setting": "S90",
+    "method": "TENT",
+    "correct": 1390,
+    "total": 1712,
+    "macro_f1": 0.7672321635546611
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 6,
+    "setting": "S90",
+    "method": "SHOT-IM",
+    "correct": 1197,
+    "total": 1712,
+    "macro_f1": 0.6582423363645559
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 6,
+    "setting": "S90",
+    "method": "JORA",
+    "correct": 1631,
+    "total": 1712,
+    "macro_f1": 0.9520471320365961
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 6,
+    "setting": "S180",
+    "method": "Affine",
+    "correct": 1542,
+    "total": 1712,
+    "macro_f1": 0.8973855111453172
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 6,
+    "setting": "S180",
+    "method": "TENT",
+    "correct": 1205,
+    "total": 1712,
+    "macro_f1": 0.6791156052594074
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 6,
+    "setting": "S180",
+    "method": "SHOT-IM",
+    "correct": 1167,
+    "total": 1712,
+    "macro_f1": 0.6288769026331339
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 6,
+    "setting": "S180",
+    "method": "JORA",
+    "correct": 1631,
+    "total": 1712,
+    "macro_f1": 0.9520471320365961
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 7,
+    "setting": "S45",
+    "method": "Affine",
+    "correct": 590,
+    "total": 760,
+    "macro_f1": 0.7950563817508831
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 7,
+    "setting": "S45",
+    "method": "TENT",
+    "correct": 591,
+    "total": 760,
+    "macro_f1": 0.7977023309629949
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 7,
+    "setting": "S45",
+    "method": "SHOT-IM",
+    "correct": 631,
+    "total": 760,
+    "macro_f1": 0.8567566119967761
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 7,
+    "setting": "S45",
+    "method": "JORA",
+    "correct": 584,
+    "total": 760,
+    "macro_f1": 0.7866825707569972
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 7,
+    "setting": "S60",
+    "method": "Affine",
+    "correct": 590,
+    "total": 760,
+    "macro_f1": 0.7943490033753763
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 7,
+    "setting": "S60",
+    "method": "TENT",
+    "correct": 585,
+    "total": 760,
+    "macro_f1": 0.7879132436037329
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 7,
+    "setting": "S60",
+    "method": "SHOT-IM",
+    "correct": 629,
+    "total": 760,
+    "macro_f1": 0.8538550493590106
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 7,
+    "setting": "S60",
+    "method": "JORA",
+    "correct": 582,
+    "total": 760,
+    "macro_f1": 0.7831503071892804
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 7,
+    "setting": "S90",
+    "method": "Affine",
+    "correct": 573,
+    "total": 760,
+    "macro_f1": 0.7693871028166418
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 7,
+    "setting": "S90",
+    "method": "TENT",
+    "correct": 574,
+    "total": 760,
+    "macro_f1": 0.7681397632904139
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 7,
+    "setting": "S90",
+    "method": "SHOT-IM",
+    "correct": 626,
+    "total": 760,
+    "macro_f1": 0.8497273413283676
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 7,
+    "setting": "S90",
+    "method": "JORA",
+    "correct": 586,
+    "total": 760,
+    "macro_f1": 0.790153337245939
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 7,
+    "setting": "S180",
+    "method": "Affine",
+    "correct": 564,
+    "total": 760,
+    "macro_f1": 0.7557756803083758
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 7,
+    "setting": "S180",
+    "method": "TENT",
+    "correct": 565,
+    "total": 760,
+    "macro_f1": 0.7504862251965427
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 7,
+    "setting": "S180",
+    "method": "SHOT-IM",
+    "correct": 624,
+    "total": 760,
+    "macro_f1": 0.8467651508386274
+  },
+  {
+    "dataset": "xd_RealWorld_multi",
+    "fold": 7,
+    "setting": "S180",
+    "method": "JORA",
+    "correct": 587,
+    "total": 760,
+    "macro_f1": 0.7918667043357492
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 0,
+    "setting": "S45",
+    "method": "Affine",
+    "correct": 168,
+    "total": 220,
+    "macro_f1": 0.7407516058028444
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 0,
+    "setting": "S45",
+    "method": "TENT",
+    "correct": 161,
+    "total": 220,
+    "macro_f1": 0.732130380010007
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 0,
+    "setting": "S45",
+    "method": "SHOT-IM",
+    "correct": 137,
+    "total": 220,
+    "macro_f1": 0.6203303594876562
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 0,
+    "setting": "S45",
+    "method": "JORA",
+    "correct": 173,
+    "total": 220,
+    "macro_f1": 0.7762794404956602
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 0,
+    "setting": "S60",
+    "method": "Affine",
+    "correct": 161,
+    "total": 220,
+    "macro_f1": 0.6875339099435926
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 0,
+    "setting": "S60",
+    "method": "TENT",
+    "correct": 141,
+    "total": 220,
+    "macro_f1": 0.6608605299490379
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 0,
+    "setting": "S60",
+    "method": "SHOT-IM",
+    "correct": 145,
+    "total": 220,
+    "macro_f1": 0.663289501982978
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 0,
+    "setting": "S60",
+    "method": "JORA",
+    "correct": 172,
+    "total": 220,
+    "macro_f1": 0.7747702100147084
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 0,
+    "setting": "S90",
+    "method": "Affine",
+    "correct": 141,
+    "total": 220,
+    "macro_f1": 0.5593268520194546
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 0,
+    "setting": "S90",
+    "method": "TENT",
+    "correct": 119,
+    "total": 220,
+    "macro_f1": 0.5555764154218918
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 0,
+    "setting": "S90",
+    "method": "SHOT-IM",
+    "correct": 142,
+    "total": 220,
+    "macro_f1": 0.6498264467568527
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 0,
+    "setting": "S90",
+    "method": "JORA",
+    "correct": 172,
+    "total": 220,
+    "macro_f1": 0.7736683332198766
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 0,
+    "setting": "S180",
+    "method": "Affine",
+    "correct": 173,
+    "total": 220,
+    "macro_f1": 0.7654291346512546
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 0,
+    "setting": "S180",
+    "method": "TENT",
+    "correct": 89,
+    "total": 220,
+    "macro_f1": 0.2699897324897325
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 0,
+    "setting": "S180",
+    "method": "SHOT-IM",
+    "correct": 205,
+    "total": 220,
+    "macro_f1": 0.9353310617204093
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 0,
+    "setting": "S180",
+    "method": "JORA",
+    "correct": 172,
+    "total": 220,
+    "macro_f1": 0.775094009873517
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 1,
+    "setting": "S45",
+    "method": "Affine",
+    "correct": 202,
+    "total": 238,
+    "macro_f1": 0.86042161092249
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 1,
+    "setting": "S45",
+    "method": "TENT",
+    "correct": 205,
+    "total": 238,
+    "macro_f1": 0.8720057597555317
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 1,
+    "setting": "S45",
+    "method": "SHOT-IM",
+    "correct": 206,
+    "total": 238,
+    "macro_f1": 0.8753684013585746
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 1,
+    "setting": "S45",
+    "method": "JORA",
+    "correct": 217,
+    "total": 238,
+    "macro_f1": 0.9200919956569312
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 1,
+    "setting": "S60",
+    "method": "Affine",
+    "correct": 202,
+    "total": 238,
+    "macro_f1": 0.86042161092249
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 1,
+    "setting": "S60",
+    "method": "TENT",
+    "correct": 206,
+    "total": 238,
+    "macro_f1": 0.8727885073561593
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 1,
+    "setting": "S60",
+    "method": "SHOT-IM",
+    "correct": 204,
+    "total": 238,
+    "macro_f1": 0.8643047895263578
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 1,
+    "setting": "S60",
+    "method": "JORA",
+    "correct": 217,
+    "total": 238,
+    "macro_f1": 0.9200919956569312
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 1,
+    "setting": "S90",
+    "method": "Affine",
+    "correct": 196,
+    "total": 238,
+    "macro_f1": 0.8351862754022752
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 1,
+    "setting": "S90",
+    "method": "TENT",
+    "correct": 205,
+    "total": 238,
+    "macro_f1": 0.8662345736500677
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 1,
+    "setting": "S90",
+    "method": "SHOT-IM",
+    "correct": 204,
+    "total": 238,
+    "macro_f1": 0.8643047895263578
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 1,
+    "setting": "S90",
+    "method": "JORA",
+    "correct": 214,
+    "total": 238,
+    "macro_f1": 0.9082734243742584
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 1,
+    "setting": "S180",
+    "method": "Affine",
+    "correct": 190,
+    "total": 238,
+    "macro_f1": 0.7708394862434561
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 1,
+    "setting": "S180",
+    "method": "TENT",
+    "correct": 183,
+    "total": 238,
+    "macro_f1": 0.7328394639197928
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 1,
+    "setting": "S180",
+    "method": "SHOT-IM",
+    "correct": 219,
+    "total": 238,
+    "macro_f1": 0.9238264606590018
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 1,
+    "setting": "S180",
+    "method": "JORA",
+    "correct": 214,
+    "total": 238,
+    "macro_f1": 0.9082734243742584
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 2,
+    "setting": "S45",
+    "method": "Affine",
+    "correct": 178,
+    "total": 207,
+    "macro_f1": 0.7365327076721381
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 2,
+    "setting": "S45",
+    "method": "TENT",
+    "correct": 119,
+    "total": 207,
+    "macro_f1": 0.4510320597277119
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 2,
+    "setting": "S45",
+    "method": "SHOT-IM",
+    "correct": 160,
+    "total": 207,
+    "macro_f1": 0.6371494932678259
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 2,
+    "setting": "S45",
+    "method": "JORA",
+    "correct": 175,
+    "total": 207,
+    "macro_f1": 0.7271632246543046
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 2,
+    "setting": "S60",
+    "method": "Affine",
+    "correct": 171,
+    "total": 207,
+    "macro_f1": 0.7124979321131548
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 2,
+    "setting": "S60",
+    "method": "TENT",
+    "correct": 116,
+    "total": 207,
+    "macro_f1": 0.4393215480172002
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 2,
+    "setting": "S60",
+    "method": "SHOT-IM",
+    "correct": 120,
+    "total": 207,
+    "macro_f1": 0.4747202132788791
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 2,
+    "setting": "S60",
+    "method": "JORA",
+    "correct": 202,
+    "total": 207,
+    "macro_f1": 0.835790368154751
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 2,
+    "setting": "S90",
+    "method": "Affine",
+    "correct": 138,
+    "total": 207,
+    "macro_f1": 0.5698742315660621
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 2,
+    "setting": "S90",
+    "method": "TENT",
+    "correct": 115,
+    "total": 207,
+    "macro_f1": 0.4378638220696783
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 2,
+    "setting": "S90",
+    "method": "SHOT-IM",
+    "correct": 125,
+    "total": 207,
+    "macro_f1": 0.44421478736422104
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 2,
+    "setting": "S90",
+    "method": "JORA",
+    "correct": 179,
+    "total": 207,
+    "macro_f1": 0.751343805977743
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 2,
+    "setting": "S180",
+    "method": "Affine",
+    "correct": 139,
+    "total": 207,
+    "macro_f1": 0.568673754364424
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 2,
+    "setting": "S180",
+    "method": "TENT",
+    "correct": 93,
+    "total": 207,
+    "macro_f1": 0.3506155339395485
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 2,
+    "setting": "S180",
+    "method": "SHOT-IM",
+    "correct": 172,
+    "total": 207,
+    "macro_f1": 0.6715315265367748
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 2,
+    "setting": "S180",
+    "method": "JORA",
+    "correct": 179,
+    "total": 207,
+    "macro_f1": 0.751343805977743
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 3,
+    "setting": "S45",
+    "method": "Affine",
+    "correct": 140,
+    "total": 196,
+    "macro_f1": 0.6942929391629802
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 3,
+    "setting": "S45",
+    "method": "TENT",
+    "correct": 79,
+    "total": 196,
+    "macro_f1": 0.41208289039187035
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 3,
+    "setting": "S45",
+    "method": "SHOT-IM",
+    "correct": 187,
+    "total": 196,
+    "macro_f1": 0.9488835386591061
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 3,
+    "setting": "S45",
+    "method": "JORA",
+    "correct": 166,
+    "total": 196,
+    "macro_f1": 0.8503753259410988
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 3,
+    "setting": "S60",
+    "method": "Affine",
+    "correct": 129,
+    "total": 196,
+    "macro_f1": 0.645002110955671
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 3,
+    "setting": "S60",
+    "method": "TENT",
+    "correct": 76,
+    "total": 196,
+    "macro_f1": 0.40280380746290245
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 3,
+    "setting": "S60",
+    "method": "SHOT-IM",
+    "correct": 149,
+    "total": 196,
+    "macro_f1": 0.7533984646490176
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 3,
+    "setting": "S60",
+    "method": "JORA",
+    "correct": 141,
+    "total": 196,
+    "macro_f1": 0.6917792935034315
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 3,
+    "setting": "S90",
+    "method": "Affine",
+    "correct": 129,
+    "total": 196,
+    "macro_f1": 0.6433155718427723
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 3,
+    "setting": "S90",
+    "method": "TENT",
+    "correct": 101,
+    "total": 196,
+    "macro_f1": 0.5344487077127502
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 3,
+    "setting": "S90",
+    "method": "SHOT-IM",
+    "correct": 188,
+    "total": 196,
+    "macro_f1": 0.9198610257152939
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 3,
+    "setting": "S90",
+    "method": "JORA",
+    "correct": 191,
+    "total": 196,
+    "macro_f1": 0.9723052959884277
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 3,
+    "setting": "S180",
+    "method": "Affine",
+    "correct": 109,
+    "total": 196,
+    "macro_f1": 0.5775722137680405
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 3,
+    "setting": "S180",
+    "method": "TENT",
+    "correct": 108,
+    "total": 196,
+    "macro_f1": 0.5833261183261182
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 3,
+    "setting": "S180",
+    "method": "SHOT-IM",
+    "correct": 174,
+    "total": 196,
+    "macro_f1": 0.8033741203150253
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 3,
+    "setting": "S180",
+    "method": "JORA",
+    "correct": 191,
+    "total": 196,
+    "macro_f1": 0.9723052959884277
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 4,
+    "setting": "S45",
+    "method": "Affine",
+    "correct": 194,
+    "total": 217,
+    "macro_f1": 0.8841189316068441
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 4,
+    "setting": "S45",
+    "method": "TENT",
+    "correct": 185,
+    "total": 217,
+    "macro_f1": 0.8344330346541756
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 4,
+    "setting": "S45",
+    "method": "SHOT-IM",
+    "correct": 193,
+    "total": 217,
+    "macro_f1": 0.899925551333536
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 4,
+    "setting": "S45",
+    "method": "JORA",
+    "correct": 197,
+    "total": 217,
+    "macro_f1": 0.9104370351744302
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 4,
+    "setting": "S60",
+    "method": "Affine",
+    "correct": 190,
+    "total": 217,
+    "macro_f1": 0.8625854374873908
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 4,
+    "setting": "S60",
+    "method": "TENT",
+    "correct": 138,
+    "total": 217,
+    "macro_f1": 0.5801249436275052
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 4,
+    "setting": "S60",
+    "method": "SHOT-IM",
+    "correct": 207,
+    "total": 217,
+    "macro_f1": 0.9589618625865962
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 4,
+    "setting": "S60",
+    "method": "JORA",
+    "correct": 195,
+    "total": 217,
+    "macro_f1": 0.9025739088902512
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 4,
+    "setting": "S90",
+    "method": "Affine",
+    "correct": 127,
+    "total": 217,
+    "macro_f1": 0.5747324222561652
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 4,
+    "setting": "S90",
+    "method": "TENT",
+    "correct": 136,
+    "total": 217,
+    "macro_f1": 0.5523001234738028
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 4,
+    "setting": "S90",
+    "method": "SHOT-IM",
+    "correct": 162,
+    "total": 217,
+    "macro_f1": 0.7157244210815639
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 4,
+    "setting": "S90",
+    "method": "JORA",
+    "correct": 197,
+    "total": 217,
+    "macro_f1": 0.907971967477974
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 4,
+    "setting": "S180",
+    "method": "Affine",
+    "correct": 173,
+    "total": 217,
+    "macro_f1": 0.8062311827985711
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 4,
+    "setting": "S180",
+    "method": "TENT",
+    "correct": 169,
+    "total": 217,
+    "macro_f1": 0.7268203080451544
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 4,
+    "setting": "S180",
+    "method": "SHOT-IM",
+    "correct": 206,
+    "total": 217,
+    "macro_f1": 0.9490636968606232
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 4,
+    "setting": "S180",
+    "method": "JORA",
+    "correct": 195,
+    "total": 217,
+    "macro_f1": 0.8998656980345717
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 5,
+    "setting": "S45",
+    "method": "Affine",
+    "correct": 176,
+    "total": 222,
+    "macro_f1": 0.8169845298970121
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 5,
+    "setting": "S45",
+    "method": "TENT",
+    "correct": 126,
+    "total": 222,
+    "macro_f1": 0.5268886086392526
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 5,
+    "setting": "S45",
+    "method": "SHOT-IM",
+    "correct": 175,
+    "total": 222,
+    "macro_f1": 0.8129189381906963
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 5,
+    "setting": "S45",
+    "method": "JORA",
+    "correct": 163,
+    "total": 222,
+    "macro_f1": 0.7546194203449227
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 5,
+    "setting": "S60",
+    "method": "Affine",
+    "correct": 173,
+    "total": 222,
+    "macro_f1": 0.8022904227417796
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 5,
+    "setting": "S60",
+    "method": "TENT",
+    "correct": 121,
+    "total": 222,
+    "macro_f1": 0.4503646252121862
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 5,
+    "setting": "S60",
+    "method": "SHOT-IM",
+    "correct": 175,
+    "total": 222,
+    "macro_f1": 0.8129189381906963
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 5,
+    "setting": "S60",
+    "method": "JORA",
+    "correct": 164,
+    "total": 222,
+    "macro_f1": 0.7599471091861706
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 5,
+    "setting": "S90",
+    "method": "Affine",
+    "correct": 169,
+    "total": 222,
+    "macro_f1": 0.7806070495135747
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 5,
+    "setting": "S90",
+    "method": "TENT",
+    "correct": 124,
+    "total": 222,
+    "macro_f1": 0.4630760304209591
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 5,
+    "setting": "S90",
+    "method": "SHOT-IM",
+    "correct": 175,
+    "total": 222,
+    "macro_f1": 0.8129189381906963
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 5,
+    "setting": "S90",
+    "method": "JORA",
+    "correct": 161,
+    "total": 222,
+    "macro_f1": 0.7437646138274739
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 5,
+    "setting": "S180",
+    "method": "Affine",
+    "correct": 149,
+    "total": 222,
+    "macro_f1": 0.6711963951201833
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 5,
+    "setting": "S180",
+    "method": "TENT",
+    "correct": 81,
+    "total": 222,
+    "macro_f1": 0.276952776952777
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 5,
+    "setting": "S180",
+    "method": "SHOT-IM",
+    "correct": 137,
+    "total": 222,
+    "macro_f1": 0.5331884984851077
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 5,
+    "setting": "S180",
+    "method": "JORA",
+    "correct": 161,
+    "total": 222,
+    "macro_f1": 0.7437646138274739
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 6,
+    "setting": "S45",
+    "method": "Affine",
+    "correct": 105,
+    "total": 215,
+    "macro_f1": 0.4457215120480426
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 6,
+    "setting": "S45",
+    "method": "TENT",
+    "correct": 69,
+    "total": 215,
+    "macro_f1": 0.2918573070980751
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 6,
+    "setting": "S45",
+    "method": "SHOT-IM",
+    "correct": 166,
+    "total": 215,
+    "macro_f1": 0.7519976617604522
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 6,
+    "setting": "S45",
+    "method": "JORA",
+    "correct": 187,
+    "total": 215,
+    "macro_f1": 0.856864148337061
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 6,
+    "setting": "S60",
+    "method": "Affine",
+    "correct": 100,
+    "total": 215,
+    "macro_f1": 0.39740067914240457
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 6,
+    "setting": "S60",
+    "method": "TENT",
+    "correct": 75,
+    "total": 215,
+    "macro_f1": 0.3238255134833077
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 6,
+    "setting": "S60",
+    "method": "SHOT-IM",
+    "correct": 133,
+    "total": 215,
+    "macro_f1": 0.6789334892706976
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 6,
+    "setting": "S60",
+    "method": "JORA",
+    "correct": 190,
+    "total": 215,
+    "macro_f1": 0.8775346519050462
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 6,
+    "setting": "S90",
+    "method": "Affine",
+    "correct": 102,
+    "total": 215,
+    "macro_f1": 0.4231405774775842
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 6,
+    "setting": "S90",
+    "method": "TENT",
+    "correct": 61,
+    "total": 215,
+    "macro_f1": 0.22757000346423917
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 6,
+    "setting": "S90",
+    "method": "SHOT-IM",
+    "correct": 154,
+    "total": 215,
+    "macro_f1": 0.5783470457287654
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 6,
+    "setting": "S90",
+    "method": "JORA",
+    "correct": 185,
+    "total": 215,
+    "macro_f1": 0.8511357158882191
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 6,
+    "setting": "S180",
+    "method": "Affine",
+    "correct": 103,
+    "total": 215,
+    "macro_f1": 0.44020943628879383
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 6,
+    "setting": "S180",
+    "method": "TENT",
+    "correct": 113,
+    "total": 215,
+    "macro_f1": 0.46052370903139667
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 6,
+    "setting": "S180",
+    "method": "SHOT-IM",
+    "correct": 134,
+    "total": 215,
+    "macro_f1": 0.6178091605561996
+  },
+  {
+    "dataset": "xd_PAMAP2_multi",
+    "fold": 6,
+    "setting": "S180",
+    "method": "JORA",
+    "correct": 185,
+    "total": 215,
+    "macro_f1": 0.8520180808992875
+  }
+]

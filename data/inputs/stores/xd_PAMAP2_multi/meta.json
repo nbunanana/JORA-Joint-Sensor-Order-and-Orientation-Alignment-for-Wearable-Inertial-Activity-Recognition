@@ -1,0 +1,70 @@
+{
+  "dataset": "PAMAP2",
+  "position": "multi",
+  "device": null,
+  "fs": 20.0,
+  "modality": "acc",
+  "channels": [
+    "pamap2_hand_acc_x",
+    "pamap2_hand_acc_y",
+    "pamap2_hand_acc_z",
+    "pamap2_chest_acc_x",
+    "pamap2_chest_acc_y",
+    "pamap2_chest_acc_z",
+    "pamap2_ankle_acc_x",
+    "pamap2_ankle_acc_y",
+    "pamap2_ankle_acc_z"
+  ],
+  "window": 100,
+  "stride": 50,
+  "harmonised": true,
+  "positions": [
+    "pamap2_hand",
+    "pamap2_chest",
+    "pamap2_ankle"
+  ],
+  "raw_to_common": {
+    "0": 6,
+    "1": 4,
+    "2": 5,
+    "3": 0,
+    "4": 1,
+    "7": 2,
+    "8": 3
+  },
+  "classes": {
+    "0": "walking",
+    "1": "running",
+    "2": "stairs_up",
+    "3": "stairs_down",
+    "4": "sitting",
+    "5": "standing",
+    "6": "lying"
+  },
+  "n_positions": 3,
+  "channels_per_position": 3,
+  "store": "xd_PAMAP2_multi",
+  "n_windows": 4402,
+  "C": 9,
+  "T": 100,
+  "dtype": "float32",
+  "X_file": "X.f32",
+  "classes_present": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "class_hist": [
+    944,
+    384,
+    445,
+    394,
+    729,
+    748,
+    758
+  ]
+}

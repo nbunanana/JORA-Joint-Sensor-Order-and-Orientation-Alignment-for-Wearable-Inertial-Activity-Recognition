@@ -1,0 +1,78 @@
+{
+  "dataset": "DSADS",
+  "position": "multi",
+  "device": null,
+  "fs": 20.0,
+  "modality": "acc",
+  "channels": [
+    "dsads_torso_acc_x",
+    "dsads_torso_acc_y",
+    "dsads_torso_acc_z",
+    "dsads_right_arm_acc_x",
+    "dsads_right_arm_acc_y",
+    "dsads_right_arm_acc_z",
+    "dsads_left_arm_acc_x",
+    "dsads_left_arm_acc_y",
+    "dsads_left_arm_acc_z",
+    "dsads_right_leg_acc_x",
+    "dsads_right_leg_acc_y",
+    "dsads_right_leg_acc_z",
+    "dsads_left_leg_acc_x",
+    "dsads_left_leg_acc_y",
+    "dsads_left_leg_acc_z"
+  ],
+  "window": 100,
+  "stride": 50,
+  "harmonised": true,
+  "positions": [
+    "dsads_torso",
+    "dsads_right_arm",
+    "dsads_left_arm",
+    "dsads_right_leg",
+    "dsads_left_leg"
+  ],
+  "raw_to_common": {
+    "0": 4,
+    "1": 5,
+    "2": 6,
+    "3": 0,
+    "4": 2,
+    "5": 3,
+    "9": 1
+  },
+  "classes": {
+    "0": "walking",
+    "1": "running",
+    "2": "stairs_up",
+    "3": "stairs_down",
+    "4": "sitting",
+    "5": "standing",
+    "6": "lying"
+  },
+  "n_positions": 5,
+  "channels_per_position": 3,
+  "store": "xd_DSADS_multi",
+  "n_windows": 6664,
+  "C": 15,
+  "T": 100,
+  "dtype": "float32",
+  "X_file": "X.f32",
+  "classes_present": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "class_hist": [
+    952,
+    952,
+    952,
+    952,
+    952,
+    952,
+    952
+  ]
+}

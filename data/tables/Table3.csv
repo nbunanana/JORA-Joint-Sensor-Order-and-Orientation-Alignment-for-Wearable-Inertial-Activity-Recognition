@@ -1,0 +1,6 @@
+﻿Configuration,DSADS,PAMAP2,Opportunity,RealWorld,HARTH,Overall
+No correction,31.05,13.22,36.68,25.97,22.32,24.64
+True order only,83.86,53.78,70.36,71.77,39.37,63.10
+True rotation correction only,32.92,12.68,44.26,25.60,31.75,27.80
+True order with continuous correction,92.52,82.83,83.08,74.84,82.89,83.25
+Unperturbed reference,95.38,78.09,85.79,79.77,85.20,84.74
