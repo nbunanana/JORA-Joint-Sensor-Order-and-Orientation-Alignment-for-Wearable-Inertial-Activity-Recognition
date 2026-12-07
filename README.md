@@ -1,15 +1,15 @@
-# JORA 论文数据与代码
+# JORA Paper Data and Code
 
-| 文件夹 | 内容 |
+| Folder | Contents |
 | --- | --- |
-| [data](data/README.md) | 实验输入、逐条件结果、逐窗口预测、稿件表格和绘图源数据 |
-| [code](code/README.md) | 表图重算、实验执行、图形生成和旋转覆盖半径核验的代码 |
+| [data](data/README.md) | Experimental inputs, per-condition results, per-window predictions, manuscript tables, and source data for figures |
+| [code](code/README.md) | Code for reproducing tables and figures, running experiments, generating plots, and verifying the rotational covering radius |
 
-在本目录打开终端。先用下面两条命令安装依赖并核对表图数据。
+Open a terminal in this directory. Run the following commands to install the dependencies and verify the data used in the tables and figures.
 
 ```text
 python -m pip install -r code/requirements.txt
 python -B code/reproduce_results.py --output output/tables_and_figures
 ```
 
-实验和绘图的入口及验证范围见 [代码说明](code/README.md)。
+See the [code documentation](code/README.md) for experiment and plotting entry points and the scope of verification.
